@@ -1,0 +1,26 @@
+{
+ "PluginInfo": {
+  "Platform": "XboxSeriesX",
+  "BasePlatform": "XboxSeriesX",
+  "PluginLibs": [
+   {
+    "LibName": "ImmerseObjectRenderer",
+    "LibId": "6623875",
+    "Type": "Effect",
+    "DLL": "ImmerseObjectRenderer",
+    "StaticLib": "ImmerseObjectRendererFX"
+   },
+   {
+    "LibName": "System",
+    "LibId": "11403271",
+    "Type": "AudioDevice"
+   },
+   {
+    "LibName": "No Output",
+    "LibId": "11862023",
+    "Type": "AudioDevice"
+   }
+  ],
+  "FileHash": "{9E6D18A5-CBA5-787D-32D0-26EE447A3CE0}"
+ }
+}

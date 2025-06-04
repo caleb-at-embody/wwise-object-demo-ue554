@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	256780262	Stop_BelieverMono_BypassSpatialization			\Default Work Unit\Stop_BelieverMono_BypassSpatialization	
+

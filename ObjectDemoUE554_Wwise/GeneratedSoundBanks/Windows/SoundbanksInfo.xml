@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="150">
+	<RootPaths>
+		<ProjectRoot>../..</ProjectRoot>
+		<SourceFilesRoot>../../.cache/Windows</SourceFilesRoot>
+		<SoundBanksRoot>.</SoundBanksRoot>
+		<ExternalSourcesInputFile></ExternalSourcesInputFile>
+		<ExternalSourcesOutputRoot>.</ExternalSourcesOutputRoot>
+	</RootPaths>
+	<DialogueEvents/>
+	<SoundBanks>
+		<SoundBank Id="256780262" Type="Event" GUID="{FEE5378E-87FE-4D61-8915-73F19C7D7182}" Language="SFX" Hash="{B1118A03-0BA8-D67C-D79F-08566CD30F8D}">
+			<ObjectPath>Stop_BelieverMono_BypassSpatialization</ObjectPath>
+			<ShortName>Stop_BelieverMono_BypassSpatialization</ShortName>
+			<Path>Event/Stop_BelieverMono_BypassSpatialization.bnk</Path>
+			<Events>
+				<Event Id="256780262" Name="Stop_BelieverMono_BypassSpatialization" ObjectPath="\Events\Default Work Unit\Stop_BelieverMono_BypassSpatialization" GUID="{FEE5378E-87FE-4D61-8915-73F19C7D7182}" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+			</Events>
+		</SoundBank>
+		<SoundBank Id="1355168291" Type="User" GUID="{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}" Language="SFX" Hash="{340381DA-1601-EE6C-63AB-5E184830134C}">
+			<ObjectPath>Init</ObjectPath>
+			<ShortName>Init</ShortName>
+			<Path>Init.bnk</Path>
+			<Plugins>
+				<ShareSets>
+					<Plugin Id="802746721" Name="Main_ImmerseObjectRenderer" ObjectPath="\Effects\Default Work Unit\Main_ImmerseObjectRenderer" GUID="{EFCC3DEB-CE02-4F9A-90F6-DAE3F9DFEC73}" LibName="ImmerseObjectRenderer" LibId="6623875"/>
+				</ShareSets>
+				<AudioDevices>
+					<Plugin Id="2317455096" Name="No_Output" ObjectPath="\Audio Devices\Default Work Unit\No_Output" GUID="{D235952C-7E6D-4C47-BCDC-78F5AA2AE32D}" LibName="No Output" LibId="11862023"/>
+					<Plugin Id="3859886410" Name="System" ObjectPath="\Audio Devices\Default Work Unit\System" GUID="{EB7A0FCB-1001-4460-B339-485B8E2F7C83}" LibName="System" LibId="11403271"/>
+				</AudioDevices>
+			</Plugins>
+			<Busses>
+				<Bus Id="25206862" Name="ObjectBus" ObjectPath="\Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\ObjectBus" GUID="{7B691ED0-B129-4356-89BF-794E3094A598}">
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="802746721"/>
+						</ShareSets>
+					</PluginRefs>
+				</Bus>
+				<Bus Id="3803692087" Name="Master Audio Bus" ObjectPath="\Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus" GUID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"/>
+			</Busses>
+		</SoundBank>
+		<SoundBank Id="1363526644" Type="Event" GUID="{B5B7A392-9039-4E89-B888-E65183945008}" Language="SFX" Hash="{21AB91CC-D2EC-2179-7F64-6DC182EE7A0D}">
+			<ObjectPath>Play_BelieverMono_BypassSpatialization</ObjectPath>
+			<ShortName>Play_BelieverMono_BypassSpatialization</ShortName>
+			<Path>Event/Play_BelieverMono_BypassSpatialization.bnk</Path>
+			<Media>
+				<File Id="90356870" Language="SFX" Streaming="false" Location="Loose">
+					<ShortName>BelieverMono.wav</ShortName>
+					<Path>Media/90356870.wem</Path>
+					<CachePath>SFX/BelieverMono_818F3B66.wem</CachePath>
+				</File>
+			</Media>
+			<Events>
+				<Event Id="1363526644" Name="Play_BelieverMono_BypassSpatialization" ObjectPath="\Events\Default Work Unit\Play_BelieverMono_BypassSpatialization" GUID="{B5B7A392-9039-4E89-B888-E65183945008}" MaxAttenuation="3000" DurationType="OneShot" DurationMin="225" DurationMax="225">
+					<MediaRefs>
+						<MediaRef Id="90356870"/>
+					</MediaRefs>
+				</Event>
+			</Events>
+		</SoundBank>
+		<SoundBank Id="3004497807" Type="Event" GUID="{90F8117A-8FA8-46CD-8640-A9C6A28A5A4B}" Language="SFX" Hash="{8A02D48F-158F-E501-7F65-A48155D226D0}">
+			<ObjectPath>Stop_BelieverMono_AzimuthPan</ObjectPath>
+			<ShortName>Stop_BelieverMono_AzimuthPan</ShortName>
+			<Path>Event/Stop_BelieverMono_AzimuthPan.bnk</Path>
+			<Events>
+				<Event Id="3004497807" Name="Stop_BelieverMono_AzimuthPan" ObjectPath="\Events\Default Work Unit\Stop_BelieverMono_AzimuthPan" GUID="{90F8117A-8FA8-46CD-8640-A9C6A28A5A4B}" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+			</Events>
+		</SoundBank>
+		<SoundBank Id="3427884618" Type="Event" GUID="{08B33BE5-7A04-4598-9001-9E19F79A5A0F}" Language="SFX" Hash="{CF836953-E431-9E37-E2ED-1659C7578CA9}">
+			<ObjectPath>Play_BelieverMono_Stationary</ObjectPath>
+			<ShortName>Play_BelieverMono_Stationary</ShortName>
+			<Path>Event/Play_BelieverMono_Stationary.bnk</Path>
+			<Media>
+				<File Id="90356870" Language="SFX" Streaming="false" Location="Loose">
+					<ShortName>BelieverMono.wav</ShortName>
+					<Path>Media/90356870.wem</Path>
+					<CachePath>SFX/BelieverMono_818F3B66.wem</CachePath>
+				</File>
+			</Media>
+			<Events>
+				<Event Id="3427884618" Name="Play_BelieverMono_Stationary" ObjectPath="\Events\Default Work Unit\Play_BelieverMono_Stationary" GUID="{08B33BE5-7A04-4598-9001-9E19F79A5A0F}" MaxAttenuation="3000" DurationType="OneShot" DurationMin="225" DurationMax="225">
+					<MediaRefs>
+						<MediaRef Id="90356870"/>
+					</MediaRefs>
+				</Event>
+			</Events>
+		</SoundBank>
+		<SoundBank Id="3544895553" Type="Event" GUID="{514629BC-CB14-4492-9081-9DDA0B3BCE0B}" Language="SFX" Hash="{33F2ECDF-C55B-3EF9-962E-A5F524922AC8}">
+			<ObjectPath>Play_BelieverMono_AzimuthPan</ObjectPath>
+			<ShortName>Play_BelieverMono_AzimuthPan</ShortName>
+			<Path>Event/Play_BelieverMono_AzimuthPan.bnk</Path>
+			<Media>
+				<File Id="90356870" Language="SFX" Streaming="false" Location="Loose">
+					<ShortName>BelieverMono.wav</ShortName>
+					<Path>Media/90356870.wem</Path>
+					<CachePath>SFX/BelieverMono_818F3B66.wem</CachePath>
+				</File>
+			</Media>
+			<Events>
+				<Event Id="3544895553" Name="Play_BelieverMono_AzimuthPan" ObjectPath="\Events\Default Work Unit\Play_BelieverMono_AzimuthPan" GUID="{514629BC-CB14-4492-9081-9DDA0B3BCE0B}" MaxAttenuation="3000" DurationType="OneShot" DurationMin="225" DurationMax="225">
+					<MediaRefs>
+						<MediaRef Id="90356870"/>
+					</MediaRefs>
+				</Event>
+			</Events>
+		</SoundBank>
+		<SoundBank Id="3748411136" Type="Event" GUID="{A1B180EC-922F-407F-B575-41BE517B5C80}" Language="SFX" Hash="{243D9593-1647-3A56-C1E4-D83EF851F6A8}">
+			<ObjectPath>Stop_BelieverMono_Stationary</ObjectPath>
+			<ShortName>Stop_BelieverMono_Stationary</ShortName>
+			<Path>Event/Stop_BelieverMono_Stationary.bnk</Path>
+			<Events>
+				<Event Id="3748411136" Name="Stop_BelieverMono_Stationary" ObjectPath="\Events\Default Work Unit\Stop_BelieverMono_Stationary" GUID="{A1B180EC-922F-407F-B575-41BE517B5C80}" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+			</Events>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{23707C97-4223-810B-0973-0DBF9B9A9A9E}</FileHash>
+</SoundBanksInfo>

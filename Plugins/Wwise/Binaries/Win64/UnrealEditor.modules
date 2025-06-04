@@ -1,0 +1,23 @@
+{
+	"BuildId": "58a1595b-9fdc-48f3-89f1-7b534e0edaa2",
+	"Modules": 
+	{
+		"AkAudio": "UnrealEditor-AkAudio.dll",
+		"AkAudioMixer": "UnrealEditor-AkAudioMixer.dll",
+		"AudiokineticTools": "UnrealEditor-AudiokineticTools.dll",
+		"Wwise": "UnrealEditor-Wwise.dll",
+		"WwiseConcurrency": "UnrealEditor-WwiseConcurrency.dll",
+		"WwiseEngineUtils": "UnrealEditor-WwiseEngineUtils.dll",
+		"WwiseFileHandler": "UnrealEditor-WwiseFileHandler.dll",
+		"WwiseObjectUtils": "UnrealEditor-WwiseObjectUtils.dll",
+		"WwiseObstructionOcclusion": "UnrealEditor-WwiseObstructionOcclusion.dll",
+		"WwiseProcessing": "UnrealEditor-WwiseProcessing.dll",
+		"WwiseProjectDatabase": "UnrealEditor-WwiseProjectDatabase.dll",
+		"WwiseReconcile": "UnrealEditor-WwiseReconcile.dll",
+		"WwiseResourceCooker": "UnrealEditor-WwiseResourceCooker.dll",
+		"WwiseResourceLoader": "UnrealEditor-WwiseResourceLoader.dll",
+		"WwiseSimpleExternalSource": "UnrealEditor-WwiseSimpleExternalSource.dll",
+		"WwiseSoundEngine": "UnrealEditor-WwiseSoundEngine.dll",
+		"WwiseUtils": "UnrealEditor-WwiseUtils.dll"
+	}
+}

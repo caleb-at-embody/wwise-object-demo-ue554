@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginInfo Platform="Windows" BasePlatform="Windows">
+	<PluginLibs>
+		<PluginLib LibName="ImmerseObjectRenderer" LibId="6623875" Type="Effect" DLL="ImmerseObjectRenderer" StaticLib="ImmerseObjectRendererFX"/>
+		<PluginLib LibName="System" LibId="11403271" Type="AudioDevice"/>
+		<PluginLib LibName="No Output" LibId="11862023" Type="AudioDevice"/>
+	</PluginLibs>
+	<FileHash>{C6DCB7D5-0F49-F0BC-4A2A-DF58CC73126D}</FileHash>
+</PluginInfo>

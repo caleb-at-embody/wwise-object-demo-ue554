@@ -1,6 +1,84 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{F274B7DE-D41C-4A9F-A9D4-7D3582A337B7}" SchemaVersion="119">
 	<Events>
-		<WorkUnit Name="Default Work Unit" ID="{F274B7DE-D41C-4A9F-A9D4-7D3582A337B7}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{F274B7DE-D41C-4A9F-A9D4-7D3582A337B7}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_BelieverMono_AzimuthPan" ID="{514629BC-CB14-4492-9081-9DDA0B3BCE0B}">
+					<ChildrenList>
+						<Action Name="" ID="{AF129E1E-F297-4753-B5DD-129490848BDF}" ShortID="370529055">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="BelieverMono_AzimuthPan" ID="{3672EDA3-D13E-4E44-BF70-87AC49D0D4F6}" WorkUnitID="{9F226059-1FF9-4E41-BF87-FB7D8BA5193F}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_BelieverMono_Stationary" ID="{08B33BE5-7A04-4598-9001-9E19F79A5A0F}">
+					<ChildrenList>
+						<Action Name="" ID="{FC0AC5D5-EAED-49D2-9BFF-CBDBECD61B5A}" ShortID="360886019">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="BelieverMono_Stationary" ID="{AFAD09F1-1B18-41AD-9F38-129433ABDBAC}" WorkUnitID="{9F226059-1FF9-4E41-BF87-FB7D8BA5193F}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_BelieverMono_BypassSpatialization" ID="{B5B7A392-9039-4E89-B888-E65183945008}">
+					<ChildrenList>
+						<Action Name="" ID="{37D0E796-BAA0-499C-9403-336C34FA4C05}" ShortID="493929084">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="BelieverMono_BypassSpatialization" ID="{7EABD8D4-5EC9-4858-BDC4-3109821F9C9F}" WorkUnitID="{9F226059-1FF9-4E41-BF87-FB7D8BA5193F}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_BelieverMono_AzimuthPan" ID="{90F8117A-8FA8-46CD-8640-A9C6A28A5A4B}">
+					<ChildrenList>
+						<Action Name="" ID="{0A2F8403-28F2-455E-B0B6-4ABE404DE6AA}" ShortID="381086130">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="BelieverMono_AzimuthPan" ID="{3672EDA3-D13E-4E44-BF70-87AC49D0D4F6}" WorkUnitID="{9F226059-1FF9-4E41-BF87-FB7D8BA5193F}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_BelieverMono_Stationary" ID="{A1B180EC-922F-407F-B575-41BE517B5C80}">
+					<ChildrenList>
+						<Action Name="" ID="{30FA6DD7-1FAE-464F-B38C-2B5012D7D32D}" ShortID="469464223">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="BelieverMono_Stationary" ID="{AFAD09F1-1B18-41AD-9F38-129433ABDBAC}" WorkUnitID="{9F226059-1FF9-4E41-BF87-FB7D8BA5193F}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_BelieverMono_BypassSpatialization" ID="{FEE5378E-87FE-4D61-8915-73F19C7D7182}">
+					<ChildrenList>
+						<Action Name="" ID="{888017AE-5CCB-4846-A707-18CEADAB3FAF}" ShortID="665048341">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="BelieverMono_BypassSpatialization" ID="{7EABD8D4-5EC9-4858-BDC4-3109821F9C9F}" WorkUnitID="{9F226059-1FF9-4E41-BF87-FB7D8BA5193F}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
 	</Events>
 </WwiseDocument>
