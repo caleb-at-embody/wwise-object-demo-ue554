@@ -1,0 +1,4 @@
+/ImmerseDemo_UE554_WwiseProject/GeneratedSoundBanks/PS5/InitBank.bnk filter=lfs diff=lfs merge=lfs -text
+/ImmerseDemo_UE554_WwiseProject/GeneratedSoundBanks/Windows/InitBank.bnk filter=lfs diff=lfs merge=lfs -text
+/ImmerseDemo_UE554_WwiseProject/GeneratedSoundBanks/XboxSeriesX/InitBank.bnk filter=lfs diff=lfs merge=lfs -text
+/ImmerseDemo_UE554_WwiseProject/Originals/SFX/Believer[[:space:]]7p1p4[[:space:]]Wwise.wav filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,1 @@
+c:\forks\UnrealEngine-5.5.4-release\Engine\Build\BatchFiles\RunUAT.bat BuildCookRun -project="c:\repos\ImmerseDemo_UE554\ImmerseDemo_UE554.uproject" -platform=PS5 -build -cook -pak -stage -deploy -run

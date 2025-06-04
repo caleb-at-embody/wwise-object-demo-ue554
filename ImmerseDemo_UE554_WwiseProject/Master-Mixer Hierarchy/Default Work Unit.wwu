@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{71385461-CCBC-41C2-9BC6-BDDDC43A5025}" SchemaVersion="119">
+	<Busses>
+		<WorkUnit Name="Default Work Unit" ID="{71385461-CCBC-41C2-9BC6-BDDDC43A5025}" PersistMode="Standalone">
+			<ChildrenList>
+				<Bus Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}">
+					<ReferenceList>
+						<Reference Name="AudioDevice" PluginName="System" CompanyID="0" PluginID="174" PluginType="7">
+							<ObjectRef Name="System" ID="{07A069BE-EE8F-4E3C-8C3E-8B6173864F13}" WorkUnitID="{C89BBA4D-42EC-4987-8578-B8DB0DB00ACC}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Bus Name="ObjectBus" ID="{C8A62864-65EC-40FA-9DC8-98C7D3ACB9F5}">
+							<PropertyList>
+								<Property Name="BusChannelConfig" Type="int32">
+									<ValueList>
+										<Value>768</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<Reference>
+										<Local>
+											<EffectSlot Name="" ID="{DDCB59AA-FC25-43CD-95D0-090D4ADA2E9F}" ShortID="44754536">
+												<ReferenceList>
+													<Reference Name="Effect" PluginName="ImmerseObjectRenderer" CompanyID="296" PluginID="101" PluginType="3">
+														<ObjectRef Name="Main_ImmerseObjectRenderer" ID="{734F99B8-404D-4FBA-9AE4-39756A4EBA43}" WorkUnitID="{6286C64D-2745-4C2C-8C01-AF4D17F70912}"/>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</Bus>
+					</ChildrenList>
+				</Bus>
+			</ChildrenList>
+		</WorkUnit>
+	</Busses>
+</WwiseDocument>

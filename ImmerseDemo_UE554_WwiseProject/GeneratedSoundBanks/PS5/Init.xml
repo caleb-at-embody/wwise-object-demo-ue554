@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="PS5" BasePlatform="PS5" SchemaVersion="16" SoundBankVersion="145">
+	<SoundBanks>
+		<SoundBank Id="1355168291" Type="User" GUID="{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}" Language="SFX" Hash="{6F956E7B-2E71-DF2D-C086-6F8014D35E00}">
+			<ObjectPath>Init</ObjectPath>
+			<ShortName>Init</ShortName>
+			<Path>Init.bnk</Path>
+			<Plugins>
+				<Custom>
+					<Plugin Id="618747514" Name="Immerse Audio Renderer (Custom)" ObjectPath="\Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\714\Immerse Audio Renderer (Custom)" GUID="{141A7302-D519-4DB6-9DB5-9C031065C3B6}" LibName="Immerse Audio Renderer" LibId="6558339"/>
+				</Custom>
+				<AudioDevices>
+					<Plugin Id="2317455096" Name="No_Output" ObjectPath="\Audio Devices\Default Work Unit\No_Output" GUID="{4C7C2AE1-15E0-41E2-8D9A-FAA0A3E9BB1B}" LibName="No Output" LibId="11862023"/>
+					<Plugin Id="3859886410" Name="System" ObjectPath="\Audio Devices\Default Work Unit\System" GUID="{07A069BE-EE8F-4E3C-8C3E-8B6173864F13}" LibName="System" LibId="11403271"/>
+				</AudioDevices>
+			</Plugins>
+			<Busses>
+				<Bus Id="1908865887" Name="714" ObjectPath="\Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\714" GUID="{C8A62864-65EC-40FA-9DC8-98C7D3ACB9F5}">
+					<PluginRefs>
+						<Custom>
+							<PluginRef Id="618747514"/>
+						</Custom>
+					</PluginRefs>
+				</Bus>
+				<Bus Id="3803692087" Name="Master Audio Bus" ObjectPath="\Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus" GUID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"/>
+			</Busses>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{20DED2BF-0D44-CCDA-899F-BF9430202473}</FileHash>
+</SoundBanksInfo>

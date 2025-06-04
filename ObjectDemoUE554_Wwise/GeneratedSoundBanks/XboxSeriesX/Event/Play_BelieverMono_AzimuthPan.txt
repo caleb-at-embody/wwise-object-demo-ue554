@@ -1,3 +1,0 @@
-Event	ID	Name			Wwise Object Path	Notes
-	3544895553	Play_BelieverMono_AzimuthPan			\Default Work Unit\Play_BelieverMono_AzimuthPan	
-

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{6286C64D-2745-4C2C-8C01-AF4D17F70912}" SchemaVersion="119">
+	<Effects>
+		<WorkUnit Name="Default Work Unit" ID="{6286C64D-2745-4C2C-8C01-AF4D17F70912}" PersistMode="Standalone">
+			<ChildrenList>
+				<Effect Name="Main_ImmerseObjectRenderer" ID="{734F99B8-404D-4FBA-9AE4-39756A4EBA43}" PluginName="ImmerseObjectRenderer" CompanyID="296" PluginID="101" PluginType="3">
+					<PropertyList>
+						<Property Name="EnableImmerse" Type="bool" Value="True"/>
+						<Property Name="UserID" Type="string" Value="caleb_obj2023win_u1_emb"/>
+					</PropertyList>
+				</Effect>
+			</ChildrenList>
+		</WorkUnit>
+	</Effects>
+</WwiseDocument>

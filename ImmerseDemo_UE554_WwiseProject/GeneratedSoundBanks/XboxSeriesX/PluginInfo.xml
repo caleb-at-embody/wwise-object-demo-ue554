@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginInfo Platform="XboxSeriesX" BasePlatform="XboxSeriesX">
+	<PluginLibs>
+		<PluginLib LibName="Immerse Audio Renderer" LibId="6558339" Type="Effect" DLL="ImmerseAudioRenderer" StaticLib="ImmerseAudioRendererFX"/>
+		<PluginLib LibName="System" LibId="11403271" Type="AudioDevice"/>
+		<PluginLib LibName="No Output" LibId="11862023" Type="AudioDevice"/>
+	</PluginLibs>
+	<FileHash>{AAA9D9F3-8C8C-885D-AC95-1123B6763DE7}</FileHash>
+</PluginInfo>

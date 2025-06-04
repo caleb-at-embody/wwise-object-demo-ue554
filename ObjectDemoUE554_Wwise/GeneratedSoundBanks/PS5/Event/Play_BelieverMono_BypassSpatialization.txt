@@ -1,3 +1,0 @@
-Event	ID	Name			Wwise Object Path	Notes
-	1363526644	Play_BelieverMono_BypassSpatialization			\Default Work Unit\Play_BelieverMono_BypassSpatialization	
-

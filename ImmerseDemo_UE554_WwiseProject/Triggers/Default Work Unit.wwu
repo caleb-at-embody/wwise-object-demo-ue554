@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{8F4DA441-EBEF-467E-BBE9-3465298B8D0B}" SchemaVersion="119">
+	<Triggers>
+		<WorkUnit Name="Default Work Unit" ID="{8F4DA441-EBEF-467E-BBE9-3465298B8D0B}" PersistMode="Standalone"/>
+	</Triggers>
+</WwiseDocument>

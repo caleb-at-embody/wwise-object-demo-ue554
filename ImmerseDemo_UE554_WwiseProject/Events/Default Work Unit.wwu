@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{C3D1F5E7-231C-4861-8E8C-8D1D60D7FC08}" SchemaVersion="119">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{C3D1F5E7-231C-4861-8E8C-8D1D60D7FC08}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_714_Callouts_MONO" ID="{D941E450-FF9E-40DD-979C-9AD8098C0582}">
+					<ChildrenList>
+						<Action Name="" ID="{BF9863DA-5275-476D-9C02-B7D9596ACE3F}" ShortID="1043123161">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="714_Callouts_MONO" ID="{7163FB5F-A0F8-4A3A-8B87-BCE255A9DE94}" WorkUnitID="{7FBDF31A-1A14-458A-86F2-B0DEE19A6211}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_BelieverMono" ID="{E48C9D53-4A66-4CEE-A287-55D5018AE531}">
+					<ChildrenList>
+						<Action Name="" ID="{79A5E572-1BE6-4E46-8D57-663223B5D17A}" ShortID="862520970">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="BelieverMono" ID="{9EC086F7-F1AE-43D7-B1CD-6A0C401923D6}" WorkUnitID="{7FBDF31A-1A14-458A-86F2-B0DEE19A6211}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_ClockCalloutsMONO" ID="{843FA8EE-A433-4185-B135-800C4F739D0C}">
+					<ChildrenList>
+						<Action Name="" ID="{A14FB5A9-55EA-4318-AD82-4FBAC50944EF}" ShortID="309132580">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ClockCalloutsMONO" ID="{8EE07AF0-D9D5-4C7D-9BE0-17B5CE8A3C69}" WorkUnitID="{7FBDF31A-1A14-458A-86F2-B0DEE19A6211}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Mono_PinkNoise_48k__12dB_Wwise" ID="{01E755B5-BA84-443D-8D43-74CFEF84CEA6}">
+					<ChildrenList>
+						<Action Name="" ID="{3223CF24-441F-4A58-937D-269A42BC10F4}" ShortID="816828069">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Mono_PinkNoise_48k_-12dB_Wwise" ID="{ECB8AA00-2CA7-46DA-82EF-385F53DBC8A2}" WorkUnitID="{7FBDF31A-1A14-458A-86F2-B0DEE19A6211}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_714_Callouts_MONO" ID="{8A730943-AE70-4171-AC65-FBE0EFB4F0ED}">
+					<ChildrenList>
+						<Action Name="" ID="{F6CAF3F1-6985-4AB2-A035-5B4DC6D3CE08}" ShortID="251542406">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="714_Callouts_MONO" ID="{7163FB5F-A0F8-4A3A-8B87-BCE255A9DE94}" WorkUnitID="{7FBDF31A-1A14-458A-86F2-B0DEE19A6211}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_BelieverMono" ID="{D644CD47-8DF2-472F-942C-156DE4B8884D}">
+					<ChildrenList>
+						<Action Name="" ID="{2E0AA786-442B-41B6-BAC5-BCDCF2C7BDDB}" ShortID="431128828">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="BelieverMono" ID="{9EC086F7-F1AE-43D7-B1CD-6A0C401923D6}" WorkUnitID="{7FBDF31A-1A14-458A-86F2-B0DEE19A6211}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_ClockCalloutsMONO" ID="{D81148A9-9CD9-44E9-92BE-A9A98812574A}">
+					<ChildrenList>
+						<Action Name="" ID="{49D2CBA5-DE18-4C05-BCF0-D8509765C15D}" ShortID="982669668">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="ClockCalloutsMONO" ID="{8EE07AF0-D9D5-4C7D-9BE0-17B5CE8A3C69}" WorkUnitID="{7FBDF31A-1A14-458A-86F2-B0DEE19A6211}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_Mono_PinkNoise_48k__12dB_Wwise" ID="{6215EF9B-A72A-4BD6-B323-8C317591E37D}">
+					<ChildrenList>
+						<Action Name="" ID="{3664070F-085B-489A-85BA-AC1D38B02BE0}" ShortID="118268807">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Mono_PinkNoise_48k_-12dB_Wwise" ID="{ECB8AA00-2CA7-46DA-82EF-385F53DBC8A2}" WorkUnitID="{7FBDF31A-1A14-458A-86F2-B0DEE19A6211}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

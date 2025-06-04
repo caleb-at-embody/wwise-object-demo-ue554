@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProjectInfo>
+	<Project Name="ImmerseDemo_UE554_WwiseProject" GUID="{A77F529F-3C7D-490C-B540-9F95C68CE556}" Generator="2022.1.18.8567"/>
+	<CacheRoot>../.cache</CacheRoot>
+	<Platforms>
+		<Platform Name="PS5" GUID="{41FAF303-C58B-4173-AC40-E0CC86A91B2D}" BasePlatform="PS5" BasePlatformGUID="{662A5E67-9D35-48DA-B6A8-B77C7F1D84E0}" Path="PS5"/>
+		<Platform Name="Windows" GUID="{1880E9A5-C548-47DB-BC7B-AE2FCC7F485E}" BasePlatform="Windows" BasePlatformGUID="{6E0CB257-C6C8-4C5C-8366-2740DFC441EB}" Path="Windows"/>
+		<Platform Name="XboxSeriesX" GUID="{FE377A2C-DEFE-42FB-91C1-A010AD103B86}" BasePlatform="XboxSeriesX" BasePlatformGUID="{26352FC0-7716-4F97-8DAF-3665EC2BB501}" Path="XboxSeriesX"/>
+	</Platforms>
+	<Languages>
+		<Language Name="English(US)" Id="684519430" GUID="{69AF67ED-E175-475F-9778-9EB425388CE9}" Default="true" UseAsStandIn="true"/>
+	</Languages>
+	<FileHash>{98A7701A-E6F0-B8DC-3341-3F01E2DD51F6}</FileHash>
+</ProjectInfo>

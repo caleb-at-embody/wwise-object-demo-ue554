@@ -1,0 +1,26 @@
+{
+ "PluginInfo": {
+  "Platform": "PS5",
+  "BasePlatform": "PS5",
+  "PluginLibs": [
+   {
+    "LibName": "Immerse Audio Renderer",
+    "LibId": "6558339",
+    "Type": "Effect",
+    "DLL": "ImmerseAudioRenderer",
+    "StaticLib": "ImmerseAudioRendererFX"
+   },
+   {
+    "LibName": "System",
+    "LibId": "11403271",
+    "Type": "AudioDevice"
+   },
+   {
+    "LibName": "No Output",
+    "LibId": "11862023",
+    "Type": "AudioDevice"
+   }
+  ],
+  "FileHash": "{8D5CC218-DB5C-D0ED-0CD0-4A06F2441053}"
+ }
+}

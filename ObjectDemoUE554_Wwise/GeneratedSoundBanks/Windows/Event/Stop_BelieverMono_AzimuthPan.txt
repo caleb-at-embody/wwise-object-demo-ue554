@@ -1,3 +1,0 @@
-Event	ID	Name			Wwise Object Path	Notes
-	3004497807	Stop_BelieverMono_AzimuthPan			\Default Work Unit\Stop_BelieverMono_AzimuthPan	
-

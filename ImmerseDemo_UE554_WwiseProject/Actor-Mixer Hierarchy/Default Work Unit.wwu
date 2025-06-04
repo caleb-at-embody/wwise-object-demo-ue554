@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{7FBDF31A-1A14-458A-86F2-B0DEE19A6211}" SchemaVersion="119">
+	<AudioObjects>
+		<WorkUnit Name="Default Work Unit" ID="{7FBDF31A-1A14-458A-86F2-B0DEE19A6211}" PersistMode="Standalone">
+			<ChildrenList>
+				<ActorMixer Name="ToObjectBus" ID="{3820098B-02D0-4686-B2CD-26BF8FC0F19C}" ShortID="188288813">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="1"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="StandardAttenuation" ID="{29A79E19-3E7E-4B3D-9212-05389E519282}" WorkUnitID="{44E91295-9A3E-4085-8D64-B14487492CBE}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{0A97FA5D-BBDA-4C3A-B26C-F49313A3E9E8}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="ObjectBus" ID="{C8A62864-65EC-40FA-9DC8-98C7D3ACB9F5}" WorkUnitID="{71385461-CCBC-41C2-9BC6-BDDDC43A5025}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="714_Callouts_MONO" ID="{7163FB5F-A0F8-4A3A-8B87-BCE255A9DE94}" ShortID="177566942">
+							<PropertyList>
+								<Property Name="3DPosition" Type="int16" Value="1"/>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
+								<Property Name="OverridePositioning" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="StandardAttenuation" ID="{29A79E19-3E7E-4B3D-9212-05389E519282}" WorkUnitID="{44E91295-9A3E-4085-8D64-B14487492CBE}"/>
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{0A97FA5D-BBDA-4C3A-B26C-F49313A3E9E8}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{71385461-CCBC-41C2-9BC6-BDDDC43A5025}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="714_Callouts_MONO" ID="{76835094-A44A-42E0-9E7D-0DC9AE4C5603}">
+									<PropertyList>
+										<Property Name="LoopBegin" Type="Real64" Value="0.771374381300638"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.771374381300638"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>714_Callouts_MONO.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="165114535"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<PositioningInfo>
+								<Position Name="" ID="{FB99763F-9473-40FB-974A-9F7717B95988}"/>
+							</PositioningInfo>
+							<ActiveSourceList>
+								<ActiveSource Name="714_Callouts_MONO" ID="{76835094-A44A-42E0-9E7D-0DC9AE4C5603}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="ClockCalloutsMONO" ID="{8EE07AF0-D9D5-4C7D-9BE0-17B5CE8A3C69}" ShortID="40194618">
+							<PropertyList>
+								<Property Name="3DPosition" Type="int16" Value="1"/>
+								<Property Name="3DSpatialization" Type="int16" Value="1"/>
+								<Property Name="OverridePositioning" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>7</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="StandardAttenuation" ID="{29A79E19-3E7E-4B3D-9212-05389E519282}" WorkUnitID="{44E91295-9A3E-4085-8D64-B14487492CBE}"/>
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{0A97FA5D-BBDA-4C3A-B26C-F49313A3E9E8}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{71385461-CCBC-41C2-9BC6-BDDDC43A5025}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="ClockCalloutsMONO" ID="{F3D72F54-4457-40F1-9B78-E93484B57546}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="4.48040292096221"/>
+										<Property Name="TrimEnd" Type="Real64" Value="18.5261104906453"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>ClockCalloutsMONO.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="436049439"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<PositioningInfo>
+								<Position Name="" ID="{79EAA539-306F-4DA0-8391-0B51B8FF2873}">
+									<ChildrenList>
+										<Path2D Name="ClockCalloutsMONO_Path" ID="{26078EF4-8805-43D9-BE5D-7EB15B945F5D}">
+											<PropertyList>
+												<Property Name="Duration" Type="Uint32" Value="14046"/>
+											</PropertyList>
+											<PointList>
+												<Point>
+													<XPos>0</XPos>
+													<YPos>25</YPos>
+													<Flags>12</Flags>
+													<Time>0</Time>
+												</Point>
+												<Point>
+													<XPos>9.567</XPos>
+													<YPos>23.097</YPos>
+													<Flags>0</Flags>
+													<Time>877</Time>
+												</Point>
+												<Point>
+													<XPos>17.678</XPos>
+													<YPos>17.678</YPos>
+													<Flags>0</Flags>
+													<Time>1755</Time>
+												</Point>
+												<Point>
+													<XPos>23.097</XPos>
+													<YPos>9.567</YPos>
+													<Flags>0</Flags>
+													<Time>2633</Time>
+												</Point>
+												<Point>
+													<XPos>25</XPos>
+													<YPos>0</YPos>
+													<Flags>0</Flags>
+													<Time>3511</Time>
+												</Point>
+												<Point>
+													<XPos>23.097</XPos>
+													<YPos>-9.567</YPos>
+													<Flags>0</Flags>
+													<Time>4389</Time>
+												</Point>
+												<Point>
+													<XPos>17.678</XPos>
+													<YPos>-17.678</YPos>
+													<Flags>0</Flags>
+													<Time>5267</Time>
+												</Point>
+												<Point>
+													<XPos>9.567</XPos>
+													<YPos>-23.097</YPos>
+													<Flags>0</Flags>
+													<Time>6145</Time>
+												</Point>
+												<Point>
+													<XPos>0</XPos>
+													<YPos>-25</YPos>
+													<Flags>0</Flags>
+													<Time>7023</Time>
+												</Point>
+												<Point>
+													<XPos>-9.567</XPos>
+													<YPos>-23.097</YPos>
+													<Flags>0</Flags>
+													<Time>7900</Time>
+												</Point>
+												<Point>
+													<XPos>-17.678</XPos>
+													<YPos>-17.678</YPos>
+													<Flags>0</Flags>
+													<Time>8778</Time>
+												</Point>
+												<Point>
+													<XPos>-23.097</XPos>
+													<YPos>-9.567</YPos>
+													<Flags>0</Flags>
+													<Time>9656</Time>
+												</Point>
+												<Point>
+													<XPos>-25</XPos>
+													<YPos>0</YPos>
+													<Flags>0</Flags>
+													<Time>10534</Time>
+												</Point>
+												<Point>
+													<XPos>-23.097</XPos>
+													<YPos>9.567</YPos>
+													<Flags>0</Flags>
+													<Time>11412</Time>
+												</Point>
+												<Point>
+													<XPos>-17.678</XPos>
+													<YPos>17.678</YPos>
+													<Flags>0</Flags>
+													<Time>12290</Time>
+												</Point>
+												<Point>
+													<XPos>-9.567</XPos>
+													<YPos>23.097</YPos>
+													<Flags>0</Flags>
+													<Time>13168</Time>
+												</Point>
+												<Point>
+													<XPos>0</XPos>
+													<YPos>25</YPos>
+													<Flags>0</Flags>
+													<Time>14046</Time>
+												</Point>
+											</PointList>
+										</Path2D>
+									</ChildrenList>
+								</Position>
+							</PositioningInfo>
+							<ActiveSourceList>
+								<ActiveSource Name="ClockCalloutsMONO" ID="{F3D72F54-4457-40F1-9B78-E93484B57546}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="BelieverMono" ID="{9EC086F7-F1AE-43D7-B1CD-6A0C401923D6}" ShortID="966412896">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{0A97FA5D-BBDA-4C3A-B26C-F49313A3E9E8}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{71385461-CCBC-41C2-9BC6-BDDDC43A5025}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="BelieverMono" ID="{165E36FB-41E7-474D-B983-54F6EFB81B54}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="2.64878018004838"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>BelieverMono.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="116310118"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="BelieverMono" ID="{165E36FB-41E7-474D-B983-54F6EFB81B54}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Mono_PinkNoise_48k_-12dB_Wwise" ID="{ECB8AA00-2CA7-46DA-82EF-385F53DBC8A2}" ShortID="156454939">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{0A97FA5D-BBDA-4C3A-B26C-F49313A3E9E8}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{71385461-CCBC-41C2-9BC6-BDDDC43A5025}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Mono_PinkNoise_48k_-12dB_Wwise" ID="{6DABA0FE-AFE1-4BDE-85C4-3FA916AA5102}">
+									<Language>SFX</Language>
+									<AudioFile>Mono_PinkNoise_48k_-12dB_Wwise.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="514943355"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Mono_PinkNoise_48k_-12dB_Wwise" ID="{6DABA0FE-AFE1-4BDE-85C4-3FA916AA5102}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</ActorMixer>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>
