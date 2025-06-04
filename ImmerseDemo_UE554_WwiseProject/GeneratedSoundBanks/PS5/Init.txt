@@ -1,9 +1,9 @@
 Audio Bus	ID	Name			Wwise Object Path	Notes
-	1908865887	714			\Default Work Unit\Master Audio Bus\714	
+	25206862	ObjectBus			\Default Work Unit\Master Audio Bus\ObjectBus	
 	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	
 
 Effect plug-ins	ID	Name	Type				Notes
-	618747514	Immerse Audio Renderer (Custom)	Immerse Audio Renderer			
+	802746721	Main_ImmerseObjectRenderer	ImmerseObjectRenderer			
 
 Audio Devices	ID	Name	Type				Notes
 	2317455096	No_Output	No Output			

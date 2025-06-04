@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	1995299935	Stop_Mono_PinkNoise_48k__12dB_Wwise			\Default Work Unit\Stop_Mono_PinkNoise_48k__12dB_Wwise	
+

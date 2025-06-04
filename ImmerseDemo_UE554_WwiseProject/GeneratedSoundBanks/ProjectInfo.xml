@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ProjectInfo>
-	<Project Name="ImmerseDemo_UE554_WwiseProject" GUID="{A77F529F-3C7D-490C-B540-9F95C68CE556}" Generator="2022.1.18.8567"/>
+	<Project Name="ImmerseDemo_UE554_WwiseProject" GUID="{A77F529F-3C7D-490C-B540-9F95C68CE556}" Generator="2023.1.13.8732"/>
 	<CacheRoot>../.cache</CacheRoot>
 	<Platforms>
 		<Platform Name="PS5" GUID="{41FAF303-C58B-4173-AC40-E0CC86A91B2D}" BasePlatform="PS5" BasePlatformGUID="{662A5E67-9D35-48DA-B6A8-B77C7F1D84E0}" Path="PS5"/>
@@ -10,5 +10,5 @@
 	<Languages>
 		<Language Name="English(US)" Id="684519430" GUID="{69AF67ED-E175-475F-9778-9EB425388CE9}" Default="true" UseAsStandIn="true"/>
 	</Languages>
-	<FileHash>{98A7701A-E6F0-B8DC-3341-3F01E2DD51F6}</FileHash>
+	<FileHash>{B0C4DC0C-AE97-E320-6E54-77C8BC18C73A}</FileHash>
 </ProjectInfo>

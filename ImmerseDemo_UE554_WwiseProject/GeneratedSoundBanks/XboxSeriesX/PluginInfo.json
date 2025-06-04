@@ -4,11 +4,11 @@
   "BasePlatform": "XboxSeriesX",
   "PluginLibs": [
    {
-    "LibName": "Immerse Audio Renderer",
-    "LibId": "6558339",
+    "LibName": "ImmerseObjectRenderer",
+    "LibId": "6623875",
     "Type": "Effect",
-    "DLL": "ImmerseAudioRenderer",
-    "StaticLib": "ImmerseAudioRendererFX"
+    "DLL": "ImmerseObjectRenderer",
+    "StaticLib": "ImmerseObjectRendererFX"
    },
    {
     "LibName": "System",
@@ -21,6 +21,6 @@
     "Type": "AudioDevice"
    }
   ],
-  "FileHash": "{1DF9D045-8CC4-8960-0D0A-4B526D308CD1}"
+  "FileHash": "{9E6D18A5-CBA5-787D-32D0-26EE447A3CE0}"
  }
 }

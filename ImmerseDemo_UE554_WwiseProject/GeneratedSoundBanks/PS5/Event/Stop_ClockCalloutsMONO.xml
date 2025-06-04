@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="PS5" BasePlatform="PS5" SchemaVersion="16" SoundBankVersion="150">
+	<SoundBanks>
+		<SoundBank Id="612456704" Type="Event" GUID="{D81148A9-9CD9-44E9-92BE-A9A98812574A}" Language="SFX" Hash="{6590FD87-4518-01D6-FB26-720B4F135388}">
+			<ObjectPath>Stop_ClockCalloutsMONO</ObjectPath>
+			<ShortName>Stop_ClockCalloutsMONO</ShortName>
+			<Path>Event/Stop_ClockCalloutsMONO.bnk</Path>
+			<Events>
+				<Event Id="612456704" Name="Stop_ClockCalloutsMONO" ObjectPath="\Events\Default Work Unit\Stop_ClockCalloutsMONO" GUID="{D81148A9-9CD9-44E9-92BE-A9A98812574A}" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+			</Events>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{05CC85D6-6F35-33BF-96E4-886678FA27B9}</FileHash>
+</SoundBanksInfo>

@@ -35,6 +35,14 @@ public abstract class WwiseUEPlatform_2023_1_Windows : WwiseUEPlatform
 			LibPath = LibPath.Replace("(StaticCRT)", "");
 		}
 		
+		// +embody
+		if (LibName == "ImmerseObjectRendererFX")
+		{
+			LibPath = LibPath.Replace("Debug", "Profile");
+			LibPath = LibPath.Replace("(StaticCRT)", "");
+		}
+		// -embody
+		
 		return Path.Combine(LibPath, LibName + ".lib");
 	}
 
@@ -52,7 +60,9 @@ public abstract class WwiseUEPlatform_2023_1_Windows : WwiseUEPlatform
 
 	public override List<string> GetAdditionalWwiseLibs()
 	{
-		return new List<string>();
+		// +embody
+		return new List<String> { "ImmerseObjectRendererFX" };
+		// -embody
 	}
 	
 	public override List<string> GetPublicSystemLibraries()

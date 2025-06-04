@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="150">
+	<SoundBanks>
+		<SoundBank Id="1799420510" Type="Event" GUID="{8A730943-AE70-4171-AC65-FBE0EFB4F0ED}" Language="SFX" Hash="{55D7DE72-EF32-B29C-3B7D-8249C36B4CD6}">
+			<ObjectPath>Stop_714_Callouts_MONO</ObjectPath>
+			<ShortName>Stop_714_Callouts_MONO</ShortName>
+			<Path>Event/Stop_714_Callouts_MONO.bnk</Path>
+			<Events>
+				<Event Id="1799420510" Name="Stop_714_Callouts_MONO" ObjectPath="\Events\Default Work Unit\Stop_714_Callouts_MONO" GUID="{8A730943-AE70-4171-AC65-FBE0EFB4F0ED}" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+			</Events>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{FF953E82-8D07-AC3D-FF32-EE81774B2737}</FileHash>
+</SoundBanksInfo>

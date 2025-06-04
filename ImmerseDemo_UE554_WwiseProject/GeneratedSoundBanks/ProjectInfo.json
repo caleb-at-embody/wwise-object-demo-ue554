@@ -3,7 +3,7 @@
   "Project": {
    "Name": "ImmerseDemo_UE554_WwiseProject",
    "GUID": "{A77F529F-3C7D-490C-B540-9F95C68CE556}",
-   "Generator": "2022.1.18.8567"
+   "Generator": "2023.1.13.8732"
   },
   "CacheRoot": "../.cache",
   "Platforms": [
@@ -38,6 +38,6 @@
     "UseAsStandIn": "true"
    }
   ],
-  "FileHash": "{2FA6C788-9CFE-62C5-49AD-B8260A8AA17E}"
+  "FileHash": "{F1B4D0EB-7CA9-20CB-E74D-77EA383385B0}"
  }
 }

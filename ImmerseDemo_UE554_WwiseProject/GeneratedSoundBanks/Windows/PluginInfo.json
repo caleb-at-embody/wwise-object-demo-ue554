@@ -4,11 +4,11 @@
   "BasePlatform": "Windows",
   "PluginLibs": [
    {
-    "LibName": "Immerse Audio Renderer",
-    "LibId": "6558339",
+    "LibName": "ImmerseObjectRenderer",
+    "LibId": "6623875",
     "Type": "Effect",
-    "DLL": "ImmerseAudioRenderer",
-    "StaticLib": "ImmerseAudioRendererFX"
+    "DLL": "ImmerseObjectRenderer",
+    "StaticLib": "ImmerseObjectRendererFX"
    },
    {
     "LibName": "System",
@@ -21,6 +21,6 @@
     "Type": "AudioDevice"
    }
   ],
-  "FileHash": "{A0116A2F-400F-AC6E-337E-E0A07AF2869E}"
+  "FileHash": "{06737DA3-E706-EE22-723A-266BDD434474}"
  }
 }

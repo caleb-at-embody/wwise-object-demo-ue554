@@ -6,22 +6,7 @@
 				<SoundBank Name="InitBank" ID="{51370E35-AA33-4C5C-B591-63B8A83E507E}">
 					<ObjectInclusionList>
 						<ObjectRef Name="ObjectBus" ID="{C8A62864-65EC-40FA-9DC8-98C7D3ACB9F5}" WorkUnitID="{71385461-CCBC-41C2-9BC6-BDDDC43A5025}" Origin="Manual" Filter="7"/>
-						<ObjectRef Name="Stop_3rd_order_ambisonics_clock_test_voice_white_noise" ID="{9EAFE542-8151-4104-AA7E-A1023ABC09CB}" WorkUnitID="{C3D1F5E7-231C-4861-8E8C-8D1D60D7FC08}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{71385461-CCBC-41C2-9BC6-BDDDC43A5025}" Origin="Manual" Filter="7"/>
-						<ObjectRef Name="Stop_7_1_4_PinkNoise_48k__12dB_Wwise" ID="{12C02FB0-7304-43C6-AF1E-2D7626B77608}" WorkUnitID="{C3D1F5E7-231C-4861-8E8C-8D1D60D7FC08}" Origin="Manual" Filter="7"/>
-						<ObjectRef Name="7_1_4_Callouts_Wwise" ID="{8272677B-85C0-4569-BCE2-68A626B830D8}" WorkUnitID="{7FBDF31A-1A14-458A-86F2-B0DEE19A6211}" Origin="Manual" Filter="7"/>
-						<ObjectRef Name="3rd-order-ambisonics-clock-test-voice-white-noise" ID="{435B5015-0AEB-46FE-8770-AF11745D77A4}" WorkUnitID="{7FBDF31A-1A14-458A-86F2-B0DEE19A6211}" Origin="Manual" Filter="7"/>
-						<ObjectRef Name="Stop_VoiceCircle_5OA" ID="{0EC48543-A354-47E6-8294-9B9516BE1D2E}" WorkUnitID="{C3D1F5E7-231C-4861-8E8C-8D1D60D7FC08}" Origin="Manual" Filter="7"/>
-						<ObjectRef Name="Play_7_1_4_PinkNoise_48k__12dB_Wwise" ID="{D584E1D4-0824-4820-8F1D-248DB8E742C6}" WorkUnitID="{C3D1F5E7-231C-4861-8E8C-8D1D60D7FC08}" Origin="Manual" Filter="7"/>
-						<ObjectRef Name="Play_7_1_4_Callouts_Wwise" ID="{0CA2AB80-93CC-4883-8DAA-38EA557EA6FC}" WorkUnitID="{C3D1F5E7-231C-4861-8E8C-8D1D60D7FC08}" Origin="Manual" Filter="7"/>
-						<ObjectRef Name="Believer 7p1p4 Wwise" ID="{5A85A1ED-376F-48FB-975F-3DB3BAA9391B}" WorkUnitID="{7FBDF31A-1A14-458A-86F2-B0DEE19A6211}" Origin="Manual" Filter="7"/>
-						<ObjectRef Name="Stop_7_1_4_Callouts_Wwise" ID="{17CC0CB3-BED8-492C-90DF-00F20A4D6BA9}" WorkUnitID="{C3D1F5E7-231C-4861-8E8C-8D1D60D7FC08}" Origin="Manual" Filter="7"/>
-						<ObjectRef Name="Play_3rd_order_ambisonics_clock_test_voice_white_noise" ID="{AC11D821-0F9A-49CA-9361-996D4462D922}" WorkUnitID="{C3D1F5E7-231C-4861-8E8C-8D1D60D7FC08}" Origin="Manual" Filter="7"/>
-						<ObjectRef Name="Play_VoiceCircle_5OA" ID="{72CE6D45-6A59-4A98-9245-68EE66308FE1}" WorkUnitID="{C3D1F5E7-231C-4861-8E8C-8D1D60D7FC08}" Origin="Manual" Filter="7"/>
-						<ObjectRef Name="Stop_Believer_7p1p4_Wwise" ID="{F3B81CD0-49FB-4C52-9910-CB8CD6F87F84}" WorkUnitID="{C3D1F5E7-231C-4861-8E8C-8D1D60D7FC08}" Origin="Manual" Filter="7"/>
-						<ObjectRef Name="7_1_4_PinkNoise_48k_-12dB_Wwise" ID="{07FB1B47-E39B-4C62-B2F2-1B61C7AB9CA1}" WorkUnitID="{7FBDF31A-1A14-458A-86F2-B0DEE19A6211}" Origin="Manual" Filter="7"/>
-						<ObjectRef Name="VoiceCircle_5OA" ID="{A3640AB0-78C8-4DAE-A39D-728F66D67291}" WorkUnitID="{7FBDF31A-1A14-458A-86F2-B0DEE19A6211}" Origin="Manual" Filter="7"/>
-						<ObjectRef Name="Play_Believer_7p1p4_Wwise" ID="{77B1F783-2CC3-4E96-8C48-1816ACB2D3C8}" WorkUnitID="{C3D1F5E7-231C-4861-8E8C-8D1D60D7FC08}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>
 					<ObjectExclusionList/>
 					<GameSyncExclusionList/>

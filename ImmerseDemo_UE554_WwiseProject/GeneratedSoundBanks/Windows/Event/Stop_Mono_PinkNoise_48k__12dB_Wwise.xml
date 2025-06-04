@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="150">
+	<SoundBanks>
+		<SoundBank Id="1995299935" Type="Event" GUID="{6215EF9B-A72A-4BD6-B323-8C317591E37D}" Language="SFX" Hash="{B389E36E-ABAD-97BE-56C0-111BA4A6FE0A}">
+			<ObjectPath>Stop_Mono_PinkNoise_48k__12dB_Wwise</ObjectPath>
+			<ShortName>Stop_Mono_PinkNoise_48k__12dB_Wwise</ShortName>
+			<Path>Event/Stop_Mono_PinkNoise_48k__12dB_Wwise.bnk</Path>
+			<Events>
+				<Event Id="1995299935" Name="Stop_Mono_PinkNoise_48k__12dB_Wwise" ObjectPath="\Events\Default Work Unit\Stop_Mono_PinkNoise_48k__12dB_Wwise" GUID="{6215EF9B-A72A-4BD6-B323-8C317591E37D}" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+			</Events>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{4F1F84BC-5F6B-4669-35E5-913F69E81E72}</FileHash>
+</SoundBanksInfo>

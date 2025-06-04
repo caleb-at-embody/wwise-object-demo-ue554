@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	399884079	Stop_BelieverMono			\Default Work Unit\Stop_BelieverMono	
+

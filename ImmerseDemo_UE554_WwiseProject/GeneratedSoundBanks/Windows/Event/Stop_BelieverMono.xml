@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="150">
+	<SoundBanks>
+		<SoundBank Id="399884079" Type="Event" GUID="{D644CD47-8DF2-472F-942C-156DE4B8884D}" Language="SFX" Hash="{CE0D0234-C4AE-88F5-7096-44A5DFE39BA2}">
+			<ObjectPath>Stop_BelieverMono</ObjectPath>
+			<ShortName>Stop_BelieverMono</ShortName>
+			<Path>Event/Stop_BelieverMono.bnk</Path>
+			<Events>
+				<Event Id="399884079" Name="Stop_BelieverMono" ObjectPath="\Events\Default Work Unit\Stop_BelieverMono" GUID="{D644CD47-8DF2-472F-942C-156DE4B8884D}" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+			</Events>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{A3F92415-D327-8589-78BF-F2C5ADAA0313}</FileHash>
+</SoundBanksInfo>

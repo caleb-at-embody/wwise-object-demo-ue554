@@ -3,7 +3,7 @@
   "Platform": {
    "Name": "XboxSeriesX",
    "BasePlatform": "XboxSeriesX",
-   "Generator": "2022.1.18.8567"
+   "Generator": "2023.1.13.8732"
   },
   "RootPaths": {
    "ProjectRoot": "../..",
@@ -14,12 +14,12 @@
   },
   "DefaultAlign": "16",
   "Settings": {
-   "AutoSoundBankDefinition": "false",
+   "AutoSoundBankDefinition": "true",
    "CopyLooseStreamedMediaFiles": "true",
    "SubFoldersForGeneratedFiles": "false",
    "RemoveUnusedGeneratedFiles": "true",
    "SourceControlGeneratedFiles": "false",
-   "GenerateHeaderFile": "false",
+   "GenerateHeaderFile": "true",
    "GenerateContentTxtFile": "true",
    "GenerateMetadataXML": "true",
    "GenerateMetadataJSON": "true",
@@ -32,6 +32,6 @@
    "PrintObjectGuid": "true",
    "PrintObjectPath": "true"
   },
-  "FileHash": "{F729855D-AC38-20FD-6BFD-5AD889A01A0F}"
+  "FileHash": "{BF3A1CD2-B521-9A7B-4CA6-5D3490446019}"
  }
 }

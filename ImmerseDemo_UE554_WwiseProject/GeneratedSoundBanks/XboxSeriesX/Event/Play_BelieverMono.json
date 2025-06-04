@@ -1,0 +1,49 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "XboxSeriesX",
+  "BasePlatform": "XboxSeriesX",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "150",
+  "SoundBanks": [
+   {
+    "Id": "4436393",
+    "Type": "Event",
+    "GUID": "{E48C9D53-4A66-4CEE-A287-55D5018AE531}",
+    "Language": "SFX",
+    "Hash": "{DB236B21-336B-FCC5-16AB-C30CCD9FCDED}",
+    "ObjectPath": "Play_BelieverMono",
+    "ShortName": "Play_BelieverMono",
+    "Path": "Event/Play_BelieverMono.bnk",
+    "Media": [
+     {
+      "Id": "116310118",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "BelieverMono.wav",
+      "Path": "Media/116310118.wem",
+      "CachePath": "SFX/BelieverMono_BD75BE69.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "4436393",
+      "Name": "Play_BelieverMono",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_BelieverMono",
+      "GUID": "{E48C9D53-4A66-4CEE-A287-55D5018AE531}",
+      "MaxAttenuation": "3000",
+      "DurationType": "OneShot",
+      "DurationMin": "222.35123",
+      "DurationMax": "222.35123",
+      "MediaRefs": [
+       {
+        "Id": "116310118"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{2422D401-675B-BD51-96E4-26C338017E62}"
+ }
+}

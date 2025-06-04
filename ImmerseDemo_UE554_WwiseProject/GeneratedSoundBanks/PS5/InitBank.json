@@ -3,226 +3,39 @@
   "Platform": "PS5",
   "BasePlatform": "PS5",
   "SchemaVersion": "16",
-  "SoundBankVersion": "145",
+  "SoundBankVersion": "150",
   "SoundBanks": [
    {
     "Id": "2954482177",
     "Type": "User",
     "GUID": "{51370E35-AA33-4C5C-B591-63B8A83E507E}",
     "Language": "SFX",
-    "Hash": "{88DE9389-1848-AA1A-8807-D924C434F9B7}",
+    "Hash": "{C6AA45C8-5B61-4EBC-03A1-5F01E728FC5D}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\InitBank",
     "ShortName": "InitBank",
     "Path": "InitBank.bnk",
-    "Media": [
-     {
-      "Id": "223755936",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "VoiceCircle_5OA.wav",
-      "CachePath": "SFX/VoiceCircle_5OA_10C4C929.wem"
-     },
-     {
-      "Id": "374361616",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "3rd-order-ambisonics-clock-test-voice-white-noise.wav",
-      "CachePath": "SFX/3rd-order-ambisonics-clock-test-voice-white-noise_10C4C929.wem"
-     },
-     {
-      "Id": "690321522",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "7.1.4_Callouts_Wwise.wav",
-      "CachePath": "SFX/7.1.4_Callouts_Wwise_10C4C929.wem"
-     },
-     {
-      "Id": "785775876",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "7.1.4_PinkNoise_48k_-12dB_Wwise.wav",
-      "CachePath": "SFX/7.1.4_PinkNoise_48k_-12dB_Wwise_D79FB2B7.wem"
-     },
-     {
-      "Id": "1058482128",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "Believer 7p1p4 Wwise.wav",
-      "CachePath": "SFX/Believer 7p1p4 Wwise_10C4C929.wem"
-     }
-    ],
     "Plugins": {
-     "Custom": [
+     "ShareSets": [
       {
-       "Id": "618747514",
-       "Name": "Immerse Audio Renderer (Custom)",
-       "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\714\\Immerse Audio Renderer (Custom)",
-       "GUID": "{141A7302-D519-4DB6-9DB5-9C031065C3B6}",
-       "LibName": "Immerse Audio Renderer",
-       "LibId": "6558339"
+       "Id": "802746721",
+       "Name": "Main_ImmerseObjectRenderer",
+       "ObjectPath": "\\Effects\\Default Work Unit\\Main_ImmerseObjectRenderer",
+       "GUID": "{734F99B8-404D-4FBA-9AE4-39756A4EBA43}",
+       "LibName": "ImmerseObjectRenderer",
+       "LibId": "6623875"
       }
      ]
     },
-    "Events": [
-     {
-      "Id": "2881751857",
-      "Name": "Play_3rd_order_ambisonics_clock_test_voice_white_noise",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_3rd_order_ambisonics_clock_test_voice_white_noise",
-      "GUID": "{AC11D821-0F9A-49CA-9361-996D4462D922}",
-      "DurationType": "OneShot",
-      "DurationMin": "25",
-      "DurationMax": "25",
-      "MediaRefs": [
-       {
-        "Id": "374361616"
-       }
-      ]
-     },
-     {
-      "Id": "3942133694",
-      "Name": "Play_7_1_4_Callouts_Wwise",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_7_1_4_Callouts_Wwise",
-      "GUID": "{0CA2AB80-93CC-4883-8DAA-38EA557EA6FC}",
-      "DurationType": "OneShot",
-      "DurationMin": "29",
-      "DurationMax": "29",
-      "MediaRefs": [
-       {
-        "Id": "690321522"
-       }
-      ]
-     },
-     {
-      "Id": "569382518",
-      "Name": "Play_7_1_4_PinkNoise_48k__12dB_Wwise",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_7_1_4_PinkNoise_48k__12dB_Wwise",
-      "GUID": "{D584E1D4-0824-4820-8F1D-248DB8E742C6}",
-      "DurationType": "Infinite",
-      "MediaRefs": [
-       {
-        "Id": "785775876"
-       }
-      ]
-     },
-     {
-      "Id": "735654509",
-      "Name": "Play_Believer_7p1p4_Wwise",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_Believer_7p1p4_Wwise",
-      "GUID": "{77B1F783-2CC3-4E96-8C48-1816ACB2D3C8}",
-      "DurationType": "OneShot",
-      "DurationMin": "225",
-      "DurationMax": "225",
-      "MediaRefs": [
-       {
-        "Id": "1058482128"
-       }
-      ]
-     },
-     {
-      "Id": "3880001328",
-      "Name": "Play_VoiceCircle_5OA",
-      "ObjectPath": "\\Events\\Default Work Unit\\Play_VoiceCircle_5OA",
-      "GUID": "{72CE6D45-6A59-4A98-9245-68EE66308FE1}",
-      "DurationType": "OneShot",
-      "DurationMin": "27.488",
-      "DurationMax": "27.488",
-      "MediaRefs": [
-       {
-        "Id": "223755936"
-       }
-      ]
-     },
-     {
-      "Id": "2678123203",
-      "Name": "Stop_3rd_order_ambisonics_clock_test_voice_white_noise",
-      "ObjectPath": "\\Events\\Default Work Unit\\Stop_3rd_order_ambisonics_clock_test_voice_white_noise",
-      "GUID": "{9EAFE542-8151-4104-AA7E-A1023ABC09CB}",
-      "MaxAttenuation": "0",
-      "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0",
-      "MediaRefs": [
-       {
-        "Id": "374361616"
-       }
-      ]
-     },
-     {
-      "Id": "3506471696",
-      "Name": "Stop_7_1_4_Callouts_Wwise",
-      "ObjectPath": "\\Events\\Default Work Unit\\Stop_7_1_4_Callouts_Wwise",
-      "GUID": "{17CC0CB3-BED8-492C-90DF-00F20A4D6BA9}",
-      "MaxAttenuation": "0",
-      "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0",
-      "MediaRefs": [
-       {
-        "Id": "690321522"
-       }
-      ]
-     },
-     {
-      "Id": "1527839796",
-      "Name": "Stop_7_1_4_PinkNoise_48k__12dB_Wwise",
-      "ObjectPath": "\\Events\\Default Work Unit\\Stop_7_1_4_PinkNoise_48k__12dB_Wwise",
-      "GUID": "{12C02FB0-7304-43C6-AF1E-2D7626B77608}",
-      "MaxAttenuation": "0",
-      "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0",
-      "MediaRefs": [
-       {
-        "Id": "785775876"
-       }
-      ]
-     },
-     {
-      "Id": "1614774687",
-      "Name": "Stop_Believer_7p1p4_Wwise",
-      "ObjectPath": "\\Events\\Default Work Unit\\Stop_Believer_7p1p4_Wwise",
-      "GUID": "{F3B81CD0-49FB-4C52-9910-CB8CD6F87F84}",
-      "MaxAttenuation": "0",
-      "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0",
-      "MediaRefs": [
-       {
-        "Id": "1058482128"
-       }
-      ]
-     },
-     {
-      "Id": "3062344402",
-      "Name": "Stop_VoiceCircle_5OA",
-      "ObjectPath": "\\Events\\Default Work Unit\\Stop_VoiceCircle_5OA",
-      "GUID": "{0EC48543-A354-47E6-8294-9B9516BE1D2E}",
-      "MaxAttenuation": "0",
-      "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0",
-      "MediaRefs": [
-       {
-        "Id": "223755936"
-       }
-      ]
-     }
-    ],
     "Busses": [
      {
-      "Id": "1908865887",
-      "Name": "714",
-      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\714",
+      "Id": "25206862",
+      "Name": "ObjectBus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\ObjectBus",
       "GUID": "{C8A62864-65EC-40FA-9DC8-98C7D3ACB9F5}",
       "PluginRefs": {
-       "Custom": [
+       "ShareSets": [
         {
-         "Id": "618747514"
+         "Id": "802746721"
         }
        ]
       }
@@ -236,6 +49,6 @@
     ]
    }
   ],
-  "FileHash": "{CDCB2AA3-07F4-5E9D-555C-A991BD9EFFCF}"
+  "FileHash": "{533B690E-4870-74C5-4C0A-2DE66DF6B5D0}"
  }
 }

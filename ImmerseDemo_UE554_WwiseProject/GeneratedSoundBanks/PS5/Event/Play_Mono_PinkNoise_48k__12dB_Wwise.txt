@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	2789954677	Play_Mono_PinkNoise_48k__12dB_Wwise			\Default Work Unit\Play_Mono_PinkNoise_48k__12dB_Wwise	
+

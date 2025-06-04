@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="PS5" BasePlatform="PS5" SchemaVersion="16" SoundBankVersion="150">
+	<SoundBanks>
+		<SoundBank Id="2789954677" Type="Event" GUID="{01E755B5-BA84-443D-8D43-74CFEF84CEA6}" Language="SFX" Hash="{7706F7AE-3753-272F-9E28-C4D8438C9C79}">
+			<ObjectPath>Play_Mono_PinkNoise_48k__12dB_Wwise</ObjectPath>
+			<ShortName>Play_Mono_PinkNoise_48k__12dB_Wwise</ShortName>
+			<Path>Event/Play_Mono_PinkNoise_48k__12dB_Wwise.bnk</Path>
+			<Media>
+				<File Id="514943355" Language="SFX" Streaming="false" Location="Loose">
+					<ShortName>Mono_PinkNoise_48k_-12dB_Wwise.wav</ShortName>
+					<Path>Media/514943355.wem</Path>
+					<CachePath>SFX/Mono_PinkNoise_48k_-12dB_Wwise_818F3B66.wem</CachePath>
+				</File>
+			</Media>
+			<Events>
+				<Event Id="2789954677" Name="Play_Mono_PinkNoise_48k__12dB_Wwise" ObjectPath="\Events\Default Work Unit\Play_Mono_PinkNoise_48k__12dB_Wwise" GUID="{01E755B5-BA84-443D-8D43-74CFEF84CEA6}" MaxAttenuation="3000" DurationType="OneShot" DurationMin="10" DurationMax="10">
+					<MediaRefs>
+						<MediaRef Id="514943355"/>
+					</MediaRefs>
+				</Event>
+			</Events>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{90316863-D1D0-48FA-E759-5B013A9E4B12}</FileHash>
+</SoundBanksInfo>

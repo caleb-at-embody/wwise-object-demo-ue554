@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PluginInfo Platform="PS5" BasePlatform="PS5">
 	<PluginLibs>
-		<PluginLib LibName="Immerse Audio Renderer" LibId="6558339" Type="Effect" DLL="ImmerseAudioRenderer" StaticLib="ImmerseAudioRendererFX"/>
+		<PluginLib LibName="ImmerseObjectRenderer" LibId="6623875" Type="Effect" DLL="ImmerseObjectRenderer" StaticLib="ImmerseObjectRendererFX"/>
 		<PluginLib LibName="System" LibId="11403271" Type="AudioDevice"/>
 		<PluginLib LibName="No Output" LibId="11862023" Type="AudioDevice"/>
 	</PluginLibs>
-	<FileHash>{2D48FD20-540D-D528-EE94-B5AAAA8B78B6}</FileHash>
+	<FileHash>{9F60D7F6-935F-10C6-A9F3-95BB8698AE1F}</FileHash>
 </PluginInfo>

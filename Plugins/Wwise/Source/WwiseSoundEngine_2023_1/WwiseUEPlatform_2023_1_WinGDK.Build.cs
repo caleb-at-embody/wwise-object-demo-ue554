@@ -48,7 +48,9 @@ public class WwiseUEPlatform_2023_1_WinGDK : WwiseUEPlatform
 
 	public override List<string> GetAdditionalWwiseLibs()
 	{
-		return new List<string>();
+		// +embody
+		return new List<String> { "ImmerseObjectRendererFX" };
+		// -embody
 	}
 	
 	public override List<string> GetPublicSystemLibraries()

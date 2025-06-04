@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="XboxSeriesX" BasePlatform="XboxSeriesX" SchemaVersion="16" SoundBankVersion="150">
+	<SoundBanks>
+		<SoundBank Id="2767721830" Type="Event" GUID="{843FA8EE-A433-4185-B135-800C4F739D0C}" Language="SFX" Hash="{BDB67771-775C-BB87-3019-7A20EAD05DD8}">
+			<ObjectPath>Play_ClockCalloutsMONO</ObjectPath>
+			<ShortName>Play_ClockCalloutsMONO</ShortName>
+			<Path>Event/Play_ClockCalloutsMONO.bnk</Path>
+			<Media>
+				<File Id="436049439" Language="SFX" Streaming="false" Location="Loose">
+					<ShortName>ClockCalloutsMONO.wav</ShortName>
+					<Path>Media/436049439.wem</Path>
+					<CachePath>SFX/ClockCalloutsMONO_3151F1D8.wem</CachePath>
+				</File>
+			</Media>
+			<Events>
+				<Event Id="2767721830" Name="Play_ClockCalloutsMONO" ObjectPath="\Events\Default Work Unit\Play_ClockCalloutsMONO" GUID="{843FA8EE-A433-4185-B135-800C4F739D0C}" MaxAttenuation="3000" DurationType="OneShot" DurationMin="14.045708" DurationMax="14.045708">
+					<MediaRefs>
+						<MediaRef Id="436049439"/>
+					</MediaRefs>
+				</Event>
+			</Events>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{EABF5B80-02FC-1881-93F3-770F59E71064}</FileHash>
+</SoundBanksInfo>

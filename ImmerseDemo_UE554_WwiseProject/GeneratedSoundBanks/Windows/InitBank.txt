@@ -1,26 +1,7 @@
-Event	ID	Name			Wwise Object Path	Notes
-	569382518	Play_7_1_4_PinkNoise_48k__12dB_Wwise			\Default Work Unit\Play_7_1_4_PinkNoise_48k__12dB_Wwise	
-	735654509	Play_Believer_7p1p4_Wwise			\Default Work Unit\Play_Believer_7p1p4_Wwise	
-	1527839796	Stop_7_1_4_PinkNoise_48k__12dB_Wwise			\Default Work Unit\Stop_7_1_4_PinkNoise_48k__12dB_Wwise	
-	1614774687	Stop_Believer_7p1p4_Wwise			\Default Work Unit\Stop_Believer_7p1p4_Wwise	
-	2678123203	Stop_3rd_order_ambisonics_clock_test_voice_white_noise			\Default Work Unit\Stop_3rd_order_ambisonics_clock_test_voice_white_noise	
-	2881751857	Play_3rd_order_ambisonics_clock_test_voice_white_noise			\Default Work Unit\Play_3rd_order_ambisonics_clock_test_voice_white_noise	
-	3062344402	Stop_VoiceCircle_5OA			\Default Work Unit\Stop_VoiceCircle_5OA	
-	3506471696	Stop_7_1_4_Callouts_Wwise			\Default Work Unit\Stop_7_1_4_Callouts_Wwise	
-	3880001328	Play_VoiceCircle_5OA			\Default Work Unit\Play_VoiceCircle_5OA	
-	3942133694	Play_7_1_4_Callouts_Wwise			\Default Work Unit\Play_7_1_4_Callouts_Wwise	
-
 Audio Bus	ID	Name			Wwise Object Path	Notes
-	1908865887	714			\Default Work Unit\Master Audio Bus\714	
+	25206862	ObjectBus			\Default Work Unit\Master Audio Bus\ObjectBus	
 	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	
 
 Effect plug-ins	ID	Name	Type				Notes
-	618747514	Immerse Audio Renderer (Custom)	Immerse Audio Renderer			
-
-In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
-	223755936	VoiceCircle_5OA	C:\repos\ImmerseDemo_UE554\ImmerseDemo_UE554_WwiseProject\.cache\Windows\SFX\VoiceCircle_5OA_10C4C929.wem		\Actor-Mixer Hierarchy\Default Work Unit\VoiceCircle_5OA		94998624
-	374361616	3rd-order-ambisonics-clock-test-voice-white-noise	C:\repos\ImmerseDemo_UE554\ImmerseDemo_UE554_WwiseProject\.cache\Windows\SFX\3rd-order-ambisonics-clock-test-voice-white-noise_10C4C929.wem		\Actor-Mixer Hierarchy\Default Work Unit\3rd-order-ambisonics-clock-test-voice-white-noise		38400096
-	690321522	7_1_4_Callouts_Wwise	C:\repos\ImmerseDemo_UE554\ImmerseDemo_UE554_WwiseProject\.cache\Windows\SFX\7.1.4_Callouts_Wwise_10C4C929.wem		\Actor-Mixer Hierarchy\Default Work Unit\7_1_4_Callouts_Wwise		33408096
-	785775876	7_1_4_PinkNoise_48k_-12dB_Wwise	C:\repos\ImmerseDemo_UE554\ImmerseDemo_UE554_WwiseProject\.cache\Windows\SFX\7.1.4_PinkNoise_48k_-12dB_Wwise_D79FB2B7.wem		\Actor-Mixer Hierarchy\Default Work Unit\7_1_4_PinkNoise_48k_-12dB_Wwise		11520096
-	1058482128	Believer 7p1p4 Wwise	C:\repos\ImmerseDemo_UE554\ImmerseDemo_UE554_WwiseProject\.cache\Windows\SFX\Believer 7p1p4 Wwise_10C4C929.wem		\Actor-Mixer Hierarchy\Default Work Unit\Believer 7p1p4 Wwise		259200096
+	802746721	Main_ImmerseObjectRenderer	ImmerseObjectRenderer			
 

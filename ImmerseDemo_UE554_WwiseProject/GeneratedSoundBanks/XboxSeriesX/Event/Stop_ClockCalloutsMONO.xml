@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="XboxSeriesX" BasePlatform="XboxSeriesX" SchemaVersion="16" SoundBankVersion="150">
+	<SoundBanks>
+		<SoundBank Id="612456704" Type="Event" GUID="{D81148A9-9CD9-44E9-92BE-A9A98812574A}" Language="SFX" Hash="{6590FD87-4518-01D6-FB26-720B4F135388}">
+			<ObjectPath>Stop_ClockCalloutsMONO</ObjectPath>
+			<ShortName>Stop_ClockCalloutsMONO</ShortName>
+			<Path>Event/Stop_ClockCalloutsMONO.bnk</Path>
+			<Events>
+				<Event Id="612456704" Name="Stop_ClockCalloutsMONO" ObjectPath="\Events\Default Work Unit\Stop_ClockCalloutsMONO" GUID="{D81148A9-9CD9-44E9-92BE-A9A98812574A}" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+			</Events>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{65B24521-4A09-D187-BD57-9D9DA59D1D77}</FileHash>
+</SoundBanksInfo>

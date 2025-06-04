@@ -1,0 +1,33 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "XboxSeriesX",
+  "BasePlatform": "XboxSeriesX",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "150",
+  "SoundBanks": [
+   {
+    "Id": "399884079",
+    "Type": "Event",
+    "GUID": "{D644CD47-8DF2-472F-942C-156DE4B8884D}",
+    "Language": "SFX",
+    "Hash": "{CE0D0234-C4AE-88F5-7096-44A5DFE39BA2}",
+    "ObjectPath": "Stop_BelieverMono",
+    "ShortName": "Stop_BelieverMono",
+    "Path": "Event/Stop_BelieverMono.bnk",
+    "Events": [
+     {
+      "Id": "399884079",
+      "Name": "Stop_BelieverMono",
+      "ObjectPath": "\\Events\\Default Work Unit\\Stop_BelieverMono",
+      "GUID": "{D644CD47-8DF2-472F-942C-156DE4B8884D}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{2A496299-2B08-7EBD-FE0F-06C667BABB60}"
+ }
+}

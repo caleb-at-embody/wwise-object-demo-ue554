@@ -34,7 +34,7 @@
 #include <AK/Plugin/ImmerseInterfaceAsync.h>
 
 #include "Wwise/API/WwiseSoundEngineAPI.h"
-#include "Wwise/WwiseSoundEngine_2022_1.h"
+#include "Wwise/WwiseSoundEngine_2023_1.h"
 #include "Wwise/EmbodyVRImmerse_WwiseUE.h"
 #include <string>
 
@@ -131,8 +131,8 @@ FString SpatialAudioModeToStatusString(SPATIAL_AUDIO_MODE mode)
         return "IMMERSE_STEREODOWNMIX";
     case SPATIAL_AUDIO_MODE::IMMERSE_PERSONALIZED:
         return "IMMERSE_PERSONALIZED";
-    case SPATIAL_AUDIO_MODE::IMMERSE_UNIVERSAL:
-        return "IMMERSE_UNIVERSAL";
+    // case SPATIAL_AUDIO_MODE::IMMERSE_UNIVERSAL:
+    //     return "IMMERSE_UNIVERSAL";
     }
     return "";
 }
@@ -596,16 +596,16 @@ void UImmerseApiHelperBase::UpdateStatusMessage(const FString &CallType,
   }
 }
 
-void UImmerseApiHelperBase::EnableHPEQ(int headsetEnumIndex)
-{
-    DBG_INFO("## UImmerseApiHelperBase::EnableHPEQ %d", headsetEnumIndex);
-    EmbodyVRImmerse_WwiseUE::EnableHPEQ((IMMERSE_HEADSET)headsetEnumIndex);
-}
+// void UImmerseApiHelperBase::EnableHPEQ(int headsetEnumIndex)
+// {
+//     DBG_INFO("## UImmerseApiHelperBase::EnableHPEQ %d", headsetEnumIndex);
+//     EmbodyVRImmerse_WwiseUE::EnableHPEQ((IMMERSE_HEADSET)headsetEnumIndex);
+// }
 
-int UImmerseApiHelperBase::GetMaxHPEQEnumIndex()
-{
-    return EmbodyVRImmerse_WwiseUE::GetMaxHPEQEnumIndex();
-}
+// int UImmerseApiHelperBase::GetMaxHPEQEnumIndex()
+// {
+//     return EmbodyVRImmerse_WwiseUE::GetMaxHPEQEnumIndex();
+// }
 
 void UImmerseApiHelperBase::SetCosmeticItemState(bool unlocked)
 {

@@ -1,0 +1,49 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "PS5",
+  "BasePlatform": "PS5",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "150",
+  "SoundBanks": [
+   {
+    "Id": "1156344448",
+    "Type": "Event",
+    "GUID": "{D941E450-FF9E-40DD-979C-9AD8098C0582}",
+    "Language": "SFX",
+    "Hash": "{033015FB-E3AF-85BF-65C7-49368D1198EF}",
+    "ObjectPath": "Play_714_Callouts_MONO",
+    "ShortName": "Play_714_Callouts_MONO",
+    "Path": "Event/Play_714_Callouts_MONO.bnk",
+    "Media": [
+     {
+      "Id": "165114535",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "714_Callouts_MONO.wav",
+      "Path": "Media/165114535.wem",
+      "CachePath": "SFX/714_Callouts_MONO_B535A609.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "1156344448",
+      "Name": "Play_714_Callouts_MONO",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_714_Callouts_MONO",
+      "GUID": "{D941E450-FF9E-40DD-979C-9AD8098C0582}",
+      "MaxAttenuation": "3000",
+      "DurationType": "OneShot",
+      "DurationMin": "28.228626",
+      "DurationMax": "28.228626",
+      "MediaRefs": [
+       {
+        "Id": "165114535"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{1AF94E07-A354-D586-DBC5-FAE47633559A}"
+ }
+}

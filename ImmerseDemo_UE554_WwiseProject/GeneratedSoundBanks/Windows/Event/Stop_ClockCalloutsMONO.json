@@ -1,0 +1,33 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "150",
+  "SoundBanks": [
+   {
+    "Id": "612456704",
+    "Type": "Event",
+    "GUID": "{D81148A9-9CD9-44E9-92BE-A9A98812574A}",
+    "Language": "SFX",
+    "Hash": "{6590FD87-4518-01D6-FB26-720B4F135388}",
+    "ObjectPath": "Stop_ClockCalloutsMONO",
+    "ShortName": "Stop_ClockCalloutsMONO",
+    "Path": "Event/Stop_ClockCalloutsMONO.bnk",
+    "Events": [
+     {
+      "Id": "612456704",
+      "Name": "Stop_ClockCalloutsMONO",
+      "ObjectPath": "\\Events\\Default Work Unit\\Stop_ClockCalloutsMONO",
+      "GUID": "{D81148A9-9CD9-44E9-92BE-A9A98812574A}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{DFA32502-7304-9CE3-8CE1-C5C6F976ADD3}"
+ }
+}

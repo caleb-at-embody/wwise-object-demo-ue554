@@ -3,26 +3,26 @@
   "Platform": "XboxSeriesX",
   "BasePlatform": "XboxSeriesX",
   "SchemaVersion": "16",
-  "SoundBankVersion": "145",
+  "SoundBankVersion": "150",
   "SoundBanks": [
    {
     "Id": "1355168291",
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{6C50EB91-F685-6828-2609-C7DC9C489550}",
+    "Hash": "{810CD2FF-EEC4-1BEE-842E-73B15055CFD4}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
     "Plugins": {
-     "Custom": [
+     "ShareSets": [
       {
-       "Id": "618747514",
-       "Name": "Immerse Audio Renderer (Custom)",
-       "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\714\\Immerse Audio Renderer (Custom)",
-       "GUID": "{141A7302-D519-4DB6-9DB5-9C031065C3B6}",
-       "LibName": "Immerse Audio Renderer",
-       "LibId": "6558339"
+       "Id": "802746721",
+       "Name": "Main_ImmerseObjectRenderer",
+       "ObjectPath": "\\Effects\\Default Work Unit\\Main_ImmerseObjectRenderer",
+       "GUID": "{734F99B8-404D-4FBA-9AE4-39756A4EBA43}",
+       "LibName": "ImmerseObjectRenderer",
+       "LibId": "6623875"
       }
      ],
      "AudioDevices": [
@@ -46,14 +46,14 @@
     },
     "Busses": [
      {
-      "Id": "1908865887",
-      "Name": "714",
-      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\714",
+      "Id": "25206862",
+      "Name": "ObjectBus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\ObjectBus",
       "GUID": "{C8A62864-65EC-40FA-9DC8-98C7D3ACB9F5}",
       "PluginRefs": {
-       "Custom": [
+       "ShareSets": [
         {
-         "Id": "618747514"
+         "Id": "802746721"
         }
        ]
       }
@@ -67,6 +67,6 @@
     ]
    }
   ],
-  "FileHash": "{C388B183-82AA-9AFA-3992-EC912B4E9483}"
+  "FileHash": "{870FDDFB-E11F-8AC6-B9FF-A5F9C8555E67}"
  }
 }

@@ -1,0 +1,33 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "XboxSeriesX",
+  "BasePlatform": "XboxSeriesX",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "150",
+  "SoundBanks": [
+   {
+    "Id": "1995299935",
+    "Type": "Event",
+    "GUID": "{6215EF9B-A72A-4BD6-B323-8C317591E37D}",
+    "Language": "SFX",
+    "Hash": "{B389E36E-ABAD-97BE-56C0-111BA4A6FE0A}",
+    "ObjectPath": "Stop_Mono_PinkNoise_48k__12dB_Wwise",
+    "ShortName": "Stop_Mono_PinkNoise_48k__12dB_Wwise",
+    "Path": "Event/Stop_Mono_PinkNoise_48k__12dB_Wwise.bnk",
+    "Events": [
+     {
+      "Id": "1995299935",
+      "Name": "Stop_Mono_PinkNoise_48k__12dB_Wwise",
+      "ObjectPath": "\\Events\\Default Work Unit\\Stop_Mono_PinkNoise_48k__12dB_Wwise",
+      "GUID": "{6215EF9B-A72A-4BD6-B323-8C317591E37D}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{49D329FD-DEB3-4B9F-822B-F29F7BB4EB3C}"
+ }
+}

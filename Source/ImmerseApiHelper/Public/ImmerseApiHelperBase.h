@@ -34,7 +34,7 @@ UENUM(BlueprintType)
 enum class ESpatialAudioModeEnum : uint8
 {
     IMMERSE_PERSONALIZED  = SPATIAL_AUDIO_MODE::IMMERSE_PERSONALIZED     UMETA(DisplayName = "Personalized"),
-    IMMERSE_UNIVERSAL     = SPATIAL_AUDIO_MODE::IMMERSE_UNIVERSAL        UMETA(DisplayName = "Universal"),
+    // IMMERSE_UNIVERSAL     = SPATIAL_AUDIO_MODE::IMMERSE_UNIVERSAL        UMETA(DisplayName = "Universal"),
     IMMERSE_STEREODOWNMIX = SPATIAL_AUDIO_MODE::IMMERSE_STEREODOWNMIX    UMETA(DisplayName = "Stereo Downmix")
 };
 
@@ -163,11 +163,11 @@ class IMMERSEAPIHELPER_API UImmerseApiHelperBase
   UFUNCTION(BlueprintCallable, Category = "Immerse")
   static void GetStoreInfo(FString& outStoreName, FString& outStoreID);
 
-  UFUNCTION(BlueprintCallable, Category = "Immerse")
-  static void EnableHPEQ(int headsetEnumIndex);
+  // UFUNCTION(BlueprintCallable, Category = "Immerse")
+  // static void EnableHPEQ(int headsetEnumIndex);
 
-  UFUNCTION(BlueprintCallable, Category = "Immerse")
-  static int GetMaxHPEQEnumIndex();
+  // UFUNCTION(BlueprintCallable, Category = "Immerse")
+  // static int GetMaxHPEQEnumIndex();
 
   UFUNCTION(BlueprintCallable, Category = "Immerse")
   static void SetCosmeticItemState(bool unlocked);

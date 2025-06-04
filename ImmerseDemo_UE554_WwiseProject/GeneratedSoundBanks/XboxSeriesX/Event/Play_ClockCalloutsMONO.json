@@ -1,0 +1,49 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "XboxSeriesX",
+  "BasePlatform": "XboxSeriesX",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "150",
+  "SoundBanks": [
+   {
+    "Id": "2767721830",
+    "Type": "Event",
+    "GUID": "{843FA8EE-A433-4185-B135-800C4F739D0C}",
+    "Language": "SFX",
+    "Hash": "{BDB67771-775C-BB87-3019-7A20EAD05DD8}",
+    "ObjectPath": "Play_ClockCalloutsMONO",
+    "ShortName": "Play_ClockCalloutsMONO",
+    "Path": "Event/Play_ClockCalloutsMONO.bnk",
+    "Media": [
+     {
+      "Id": "436049439",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "ClockCalloutsMONO.wav",
+      "Path": "Media/436049439.wem",
+      "CachePath": "SFX/ClockCalloutsMONO_3151F1D8.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2767721830",
+      "Name": "Play_ClockCalloutsMONO",
+      "ObjectPath": "\\Events\\Default Work Unit\\Play_ClockCalloutsMONO",
+      "GUID": "{843FA8EE-A433-4185-B135-800C4F739D0C}",
+      "MaxAttenuation": "3000",
+      "DurationType": "OneShot",
+      "DurationMin": "14.045708",
+      "DurationMax": "14.045708",
+      "MediaRefs": [
+       {
+        "Id": "436049439"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{F58A5BCC-B304-BFF8-68D2-EF2BABB88C39}"
+ }
+}
