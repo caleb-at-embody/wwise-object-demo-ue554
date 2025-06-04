@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{0EE0C262-8F1C-4639-9A81-C84F3897F4DC}" SchemaVersion="119">
+	<Effects>
+		<WorkUnit Name="Default Work Unit" ID="{0EE0C262-8F1C-4639-9A81-C84F3897F4DC}" PersistMode="Standalone">
+			<ChildrenList>
+				<Effect Name="Main_ImmerseObjectRenderer" ID="{EFCC3DEB-CE02-4F9A-90F6-DAE3F9DFEC73}" PluginName="ImmerseObjectRenderer" CompanyID="296" PluginID="101" PluginType="3">
+					<PropertyList>
+						<Property Name="EnableImmerse" Type="bool" Value="True"/>
+						<Property Name="HeadphoneEq" Type="int32" Value="104"/>
+						<Property Name="UserID" Type="string" Value="caleb_obj2023win_u1_emb"/>
+					</PropertyList>
+				</Effect>
+			</ChildrenList>
+		</WorkUnit>
+	</Effects>
+</WwiseDocument>
