@@ -26,10 +26,10 @@ public:
 	static bool ResetUser();
 	static bool CheckUserStatus();
 	static bool InitializeCommerce(uint64 sonyUserId);
-	static bool LaunchInAppPurchase(); 
-	// static bool EnableHPEQ(IMMERSE_HEADSET headsetEnumIndex);
-	// static int GetMaxHPEQEnumIndex();
+	static bool LaunchInAppPurchase();
+	static bool EnableHPEQ(const FString& idAsString);
 	static bool SetCosmeticItemState(bool unlocked);
+	static bool GetHeadsetList(const SImmerseHeadsetModel** headsets, size_t* num_headsets);
 
 private:
 	static const int msImmerseEnginePathMax{ 1024 };

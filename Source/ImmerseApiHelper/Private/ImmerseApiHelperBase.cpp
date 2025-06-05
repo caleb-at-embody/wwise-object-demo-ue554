@@ -596,15 +596,26 @@ void UImmerseApiHelperBase::UpdateStatusMessage(const FString &CallType,
   }
 }
 
-// void UImmerseApiHelperBase::EnableHPEQ(int headsetEnumIndex)
-// {
-//     DBG_INFO("## UImmerseApiHelperBase::EnableHPEQ %d", headsetEnumIndex);
-//     EmbodyVRImmerse_WwiseUE::EnableHPEQ((IMMERSE_HEADSET)headsetEnumIndex);
-// }
+void UImmerseApiHelperBase::EnableHPEQ(const FString& idAsString)
+{
+    EmbodyVRImmerse_WwiseUE::EnableHPEQ(idAsString);
+}
 
-// int UImmerseApiHelperBase::GetMaxHPEQEnumIndex()
+int UImmerseApiHelperBase::GetMaxHPEQEnumIndex()
+{
+    SImmerseHeadsetModel* headsets = nullptr;
+    size_t count = 0;
+    if (EmbodyVRImmerse_WwiseUE::GetHeadsetList(const_cast<const SImmerseHeadsetModel**>(&headsets), &count))
+    {
+        return count;
+    }
+
+    return 0;
+}
+
+// TArray<FString> UImmerseApiHelperBase::GetHPEQHeadsetNames()
 // {
-//     return EmbodyVRImmerse_WwiseUE::GetMaxHPEQEnumIndex();
+// 
 // }
 
 void UImmerseApiHelperBase::SetCosmeticItemState(bool unlocked)

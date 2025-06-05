@@ -163,11 +163,14 @@ class IMMERSEAPIHELPER_API UImmerseApiHelperBase
   UFUNCTION(BlueprintCallable, Category = "Immerse")
   static void GetStoreInfo(FString& outStoreName, FString& outStoreID);
 
-  // UFUNCTION(BlueprintCallable, Category = "Immerse")
-  // static void EnableHPEQ(int headsetEnumIndex);
+  UFUNCTION(BlueprintCallable, Category = "Immerse")
+  static void EnableHPEQ(const FString& idAsString);
 
-  // UFUNCTION(BlueprintCallable, Category = "Immerse")
-  // static int GetMaxHPEQEnumIndex();
+  UFUNCTION(BlueprintCallable, Category = "Immerse")
+  static int GetMaxHPEQEnumIndex();
+
+//   UFUNCTION(BlueprintCallable, Category = "Immerse")
+//   static TArray<FString> GetHPEQHeadsetNames();
 
   UFUNCTION(BlueprintCallable, Category = "Immerse")
   static void SetCosmeticItemState(bool unlocked);

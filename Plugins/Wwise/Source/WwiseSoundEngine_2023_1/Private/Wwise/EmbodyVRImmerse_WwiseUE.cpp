@@ -197,19 +197,25 @@ bool EmbodyVRImmerse_WwiseUE::LaunchInAppPurchase() {
 }
 
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-// bool EmbodyVRImmerse_WwiseUE::EnableHPEQ(IMMERSE_HEADSET headsetEnumIndex)
-// {
-// 	bool result = false;
-// 	IMMERSE_RESULT immerseResult = Immerse_EnableHPEQ(headsetEnumIndex);
-// 	result = immerseResult == IMMERSE_SUCCESS;
-// 	return result;
-// }
+bool EmbodyVRImmerse_WwiseUE::EnableHPEQ(const FString& id)
+{
+	bool result;
+	std::string idString(TCHAR_TO_ANSI(*id));
+	char* endPtr = nullptr;
+	uint64_t parsedValue = strtoull(idString.c_str(), &endPtr, 10);
+	IMMERSE_RESULT immerseResult = Immerse_EnableHPEQ(parsedValue);
+	result = immerseResult == IMMERSE_SUCCESS;
+	return result;
+}
 
 ////////////////////////////////////////////////////////////////
-// int EmbodyVRImmerse_WwiseUE::GetMaxHPEQEnumIndex()
-// {
-// 	return IMMERSE_HEADSET::IMMERSE_HEADSET_MAX_HEADSETS - 1;
-// }
+bool EmbodyVRImmerse_WwiseUE::GetHeadsetList(const SImmerseHeadsetModel** headsets, size_t* num_headsets)
+{
+	if (!headsets) return false;
+	if (!num_headsets) return false;
+	IMMERSE_RESULT immerseResult = Immerse_GetHeadsetList(headsets, num_headsets);
+	return immerseResult == IMMERSE_SUCCESS;
+}
 
 ////////////////////////////////////////////////////////////////
 bool EmbodyVRImmerse_WwiseUE::SetCosmeticItemState(bool unlocked)
