@@ -169,9 +169,6 @@ class IMMERSEAPIHELPER_API UImmerseApiHelperBase
   UFUNCTION(BlueprintCallable, Category = "Immerse")
   static int GetMaxHPEQEnumIndex();
 
-//   UFUNCTION(BlueprintCallable, Category = "Immerse")
-//   static TArray<FString> GetHPEQHeadsetNames();
-
   UFUNCTION(BlueprintCallable, Category = "Immerse")
   static void SetCosmeticItemState(bool unlocked);
 

@@ -613,11 +613,6 @@ int UImmerseApiHelperBase::GetMaxHPEQEnumIndex()
     return 0;
 }
 
-// TArray<FString> UImmerseApiHelperBase::GetHPEQHeadsetNames()
-// {
-// 
-// }
-
 void UImmerseApiHelperBase::SetCosmeticItemState(bool unlocked)
 {
     DBG_INFO("## UImmerseApiHelperBase::SetCosmeticItemState: %d", unlocked);
