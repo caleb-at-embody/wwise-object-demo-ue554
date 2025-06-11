@@ -2,9 +2,9 @@
 
 using UnrealBuildTool;
 
-public class ImmerseDemo_UE554 : ModuleRules
+public class TechlandDemo_UE554 : ModuleRules
 {
-	public ImmerseDemo_UE554(ReadOnlyTargetRules Target) : base(Target)
+	public TechlandDemo_UE554(ReadOnlyTargetRules Target) : base(Target)
 	{
 		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
 	

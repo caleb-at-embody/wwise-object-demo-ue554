@@ -5,7 +5,7 @@
 	"Description": "",
 	"Modules": [
 		{
-			"Name": "ImmerseDemo_UE554",
+			"Name": "TechlandDemo_UE554",
 			"Type": "Runtime",
 			"LoadingPhase": "Default"
 		},
