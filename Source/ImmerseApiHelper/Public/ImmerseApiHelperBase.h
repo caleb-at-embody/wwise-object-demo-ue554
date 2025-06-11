@@ -167,6 +167,9 @@ class IMMERSEAPIHELPER_API UImmerseApiHelperBase
   static void EnableHPEQ(const FString& idAsString);
 
   UFUNCTION(BlueprintCallable, Category = "Immerse")
+  static void GetHPEQHeadsetList(TArray<FString>& OutKeys, TArray<FString>& OutValues);
+
+  UFUNCTION(BlueprintCallable, Category = "Immerse")
   static int GetMaxHPEQEnumIndex();
 
   UFUNCTION(BlueprintCallable, Category = "Immerse")

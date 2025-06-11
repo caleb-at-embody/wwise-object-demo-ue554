@@ -601,6 +601,28 @@ void UImmerseApiHelperBase::EnableHPEQ(const FString& idAsString)
     EmbodyVRImmerse_WwiseUE::EnableHPEQ(idAsString);
 }
 
+void UImmerseApiHelperBase::GetHPEQHeadsetList(TArray<FString>& OutKeys, TArray<FString>& OutValues)
+{
+    SImmerseHeadsetModel* headsets = nullptr;
+    size_t count = 0;
+    TArray<FString> Keys, Values;
+
+    EmbodyVRImmerse_WwiseUE::GetHeadsetList(const_cast<const SImmerseHeadsetModel**>(&headsets), &count);
+
+    for (size_t i = 0; i < count; ++i)
+    {
+        // kind of disastrous, but the idea is to make it clear what
+        // ids map to what headset names.
+        FString Key = FString(std::to_string(static_cast<int>(headsets[i].mHeadsetId)).c_str());
+        Keys.Add(Key);
+        FString Value = Key + FString(": ") + FString(headsets[i].mHeadsetName);
+        Values.Add(Value);
+    }
+
+    OutKeys = Keys;
+    OutValues = Values;
+}
+
 int UImmerseApiHelperBase::GetMaxHPEQEnumIndex()
 {
     SImmerseHeadsetModel* headsets = nullptr;
