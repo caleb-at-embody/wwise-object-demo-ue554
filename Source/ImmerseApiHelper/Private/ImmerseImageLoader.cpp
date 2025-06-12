@@ -141,6 +141,93 @@ UTexture2D* AImmerseImageLoader::GenerateQRCode(const FString& StringToEncode)
 }
 
 ////////////////////////////////////////////////////////////////////////////////////////////////
+bool AImmerseImageLoader::GenerateQRCodeAsJpeg(const FString StringToEncode, FString& outFileName)
+{
+    // CONVERT TEXT TO QR CODE BITMAP
+
+    static char textToEncode_cz[4096];
+#ifdef WIN32
+    strcpy_s(textToEncode_cz, 4096, TCHAR_TO_ANSI(*StringToEncode));
+#else
+    strcpy(textToEncode_cz, TCHAR_TO_ANSI(*StringToEncode));
+#endif
+    auto text = textToEncode_cz;
+
+    uint8_t qrcode[qrcodegen_BUFFER_LEN_MAX];
+    uint8_t tempBuffer[qrcodegen_BUFFER_LEN_MAX];
+    bool ok = qrcodegen_encodeText(text, tempBuffer, qrcode,
+        qrcodegen_Ecc_HIGH, qrcodegen_VERSION_MIN, qrcodegen_VERSION_MAX, qrcodegen_Mask_AUTO, true);
+
+    if (!ok)
+    {
+        UE_LOG(LogTemp, Error, TEXT("[GenerateQRCode] Error generating QR code for string %s"), *StringToEncode);
+        return false;
+    }
+
+    // RENDER SCALED BITMAP
+
+    int size = qrcodegen_getSize(qrcode);
+    int border = 4;
+    int factor = 8;
+
+    const int64 width = (size + 2 * border) * factor;
+    const int64 height = (size + 2 * border) * factor;
+
+    uint32* bitmap_data = new uint32[width * height];
+
+    for (int y = -border; y < size + border; y++) {
+        FString s = "";
+        int offset_y = (y + border) * width * factor;
+        for (int x = -border; x < size + border; x++) {
+            auto m = qrcodegen_getModule(qrcode, x, y);
+            int offset_x = (x + border) * factor;
+            auto color = m ? FColor(0, 0, 0, 255) : FColor(255, 255, 255, 255);
+            uint32 pattern = color.Bits;
+            for (int y2 = 0; y2 < factor; y2++)
+            {
+                int offset_y2 = y2 * width;
+                for (int x2 = 0; x2 < factor; x2++)
+                {
+                    int offset_x2 = x2;
+                    int offset = offset_y + offset_x + offset_y2 + offset_x2;
+                    bitmap_data[offset] = pattern;
+                }
+            }
+        }
+    }
+
+    // SAVE AS JPEG BUFFER
+    IImageWrapperModule& ImageWrapperModule = FModuleManager::LoadModuleChecked<IImageWrapperModule>(FName("ImageWrapper"));
+    TSharedPtr<IImageWrapper> JpegWrapper = ImageWrapperModule.CreateImageWrapper(EImageFormat::JPEG);
+    if (!JpegWrapper->SetRaw(bitmap_data, width * height * sizeof(uint32), width, height, ERGBFormat::BGRA, 8))
+    {
+        UE_LOG(LogTemp, Error, TEXT("[ResaveAsJpeg] Unable to set bitmap data"));
+        delete[] bitmap_data;
+        return false;
+    }
+    delete[] bitmap_data;
+
+    auto recompressed = JpegWrapper->GetCompressed(90);
+#if PLATFORM_PS5
+    // For development purposes only.
+    // Replace with /download0 if used in production
+    outFileName = "/devlog/app/qr-temp.jpg";
+#else
+    outFileName = "qr-temp.jpg";
+#endif
+
+    if (!FFileHelper::SaveArrayToFile(recompressed, *outFileName))
+    {
+        UE_LOG(LogTemp, Error, TEXT("[ResaveAsJpeg] Failed to save as: %s"), *outFileName);
+        outFileName = "";
+        return false;
+    }
+
+    UE_LOG(LogTemp, Verbose, TEXT("[ResaveAsJpeg] QR code saved as %s"), *outFileName);
+    return true;
+}
+
+////////////////////////////////////////////////////////////////////////////////////////////////
 bool AImmerseImageLoader::ResaveAsJpeg(const FString& Path)
 {
     IImageWrapperModule& ImageWrapperModule = FModuleManager::LoadModuleChecked<IImageWrapperModule>(FName("ImageWrapper"));

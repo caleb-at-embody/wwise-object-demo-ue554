@@ -24,11 +24,17 @@ class IMMERSEAPIHELPER_API AImmerseImageLoader : public AActor
 public:
     AImmerseImageLoader();
 
-    UFUNCTION(BlueprintCallable, Category = "UI") UTexture2D * UpdateTexture(const FString& TexturePath);
-    UFUNCTION(BlueprintCallable, Category = "UI") bool ResaveAsJpeg(const FString& TexturePath);
+    UFUNCTION(BlueprintCallable, Category = "UI") 
+    UTexture2D * UpdateTexture(const FString& TexturePath);
+    
+    UFUNCTION(BlueprintCallable, Category = "UI") 
+    bool ResaveAsJpeg(const FString& TexturePath);
 
-    UFUNCTION(BlueprintCallable, Category = "UI") UTexture2D* GenerateQRCode(const FString& StringToEncode);
-
+    UFUNCTION(BlueprintCallable, Category = "UI") 
+    UTexture2D* GenerateQRCode(const FString& StringToEncode);
+    
+    UFUNCTION(BlueprintCallable, Category = "UI")
+    bool GenerateQRCodeAsJpeg(const FString StringToEncode, FString& outFileName);
 protected:
     virtual void BeginPlay() override;
     UTexture2D* LoadTextureFromPath(const FString& Path);
