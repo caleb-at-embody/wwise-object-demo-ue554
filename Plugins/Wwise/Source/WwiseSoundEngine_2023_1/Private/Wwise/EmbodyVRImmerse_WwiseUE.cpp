@@ -120,6 +120,7 @@ bool EmbodyVRImmerse_WwiseUE::SetUserID(FString inUserId) {
 	SUserId userId;
 	userId.mDisplayName = UserID.c_str();
 	userId.mUniqueIdentifier = UserID.c_str();
+	userId.mIsUnderage = false;
 	IMMERSE_RESULT immerseResult = Immerse_SetUserId(&userId);
 	if (immerseResult != IMMERSE_SUCCESS) {
 		UE_LOG(____LOG_IMMERSE_INTEGRATION____, Log, TEXT("Immerse_SetUserId failed: %d"), immerseResult);
