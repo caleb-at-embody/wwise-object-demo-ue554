@@ -161,9 +161,6 @@ class IMMERSEAPIHELPER_API UImmerseApiHelperBase
   static void GetVersionAlt(FString& pluginVersion, FString& GTEnabled);
 
   UFUNCTION(BlueprintCallable, Category = "Immerse")
-  static void GetStoreInfo(FString& outStoreName, FString& outStoreID);
-
-  UFUNCTION(BlueprintCallable, Category = "Immerse")
   static void EnableHPEQ(const FString& idAsString);
 
   UFUNCTION(BlueprintCallable, Category = "Immerse")

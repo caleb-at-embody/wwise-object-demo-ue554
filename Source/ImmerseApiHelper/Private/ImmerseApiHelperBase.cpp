@@ -569,12 +569,6 @@ void UImmerseApiHelperBase::GetVersionAlt(FString& pluginVersion, FString& GTEna
     GTEnabled = IMMERSE_PLUGIN_GT_ENABLED;
 }
 
-void UImmerseApiHelperBase::GetStoreInfo(FString& outStoreName, FString& outStoreID)
-{
-    outStoreName = IMMERSE_STORE_NAME;
-    outStoreID = IMMERSE_STORE_ID;
-}
-
 void UImmerseApiHelperBase::UpdateStatusMessage(const FString &CallType,
                                                 const FString &MessageHeadline,
                                                 const FString &MessageBody,
