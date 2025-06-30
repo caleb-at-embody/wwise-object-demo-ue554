@@ -501,7 +501,9 @@ void UImmerseApiHelperBase::Initialize() {
   DBG_INFO("## UImmerseApiHelperBase::Initialize", 0);
   FString immerseApiLibraryPath = StaticInit.GetImmerseDllPath(); // FString(IMMERSEAPI_EXPECTED_PATH);
   FString dataStoragePath = TEXT("");
-  bool initialized = EmbodyVRImmerse_WwiseUE::InitializeImmerse(immerseApiLibraryPath, dataStoragePath, ImmerseAsyncCallback);
+  // (DIFFERENCE)
+  // bool initialized = EmbodyVRImmerse_WwiseUE::InitializeImmerse(immerseApiLibraryPath, dataStoragePath, ImmerseAsyncCallback);
+  bool initialized = EmbodyVRImmerse_WwiseUE::InitializeImmerse(immerseApiLibraryPath, dataStoragePath, ImmerseAsyncCallback, nullptr);
   if (!initialized) {
     USingletonManager* Manager = USingletonManager::GetInstance();
     if (Manager) {
@@ -526,9 +528,9 @@ void UImmerseApiHelperBase::Terminate() {
   EmbodyVRImmerse_WwiseUE::Terminate();
 }
 
-void UImmerseApiHelperBase::SetUserID(FString inUserId) {
+void UImmerseApiHelperBase::SetUserID(FString inUserId, bool bIsUnderage) {
   DBG_INFO("## UImmerseApiHelperBase::SetUserID: %s", *inUserId);
-  EmbodyVRImmerse_WwiseUE::SetUserID(inUserId);
+  EmbodyVRImmerse_WwiseUE::SetUserID(inUserId, bIsUnderage);
 }
 
 void UImmerseApiHelperBase::ResetUser() {
@@ -548,7 +550,9 @@ void UImmerseApiHelperBase::EnableImmerse(ESpatialAudioModeEnum mode) {
 
 void UImmerseApiHelperBase::InitializeCommerce() {
   DBG_INFO("## UImmerseApiHelperBase::InitializeCommerce", 0);
-  EmbodyVRImmerse_WwiseUE::InitializeCommerce(0);
+  // (DIFFERENCE)
+  // EmbodyVRImmerse_WwiseUE::InitializeCommerce(0);
+  EmbodyVRImmerse_WwiseUE::InitializeCommerce(IMMERSE_COMMERCE_STORE::IMMERSE_COMMERCE_STORE_EMBODY, "0");
 }
 
 void UImmerseApiHelperBase::LaunchInAppPurchase() {
@@ -617,6 +621,7 @@ void UImmerseApiHelperBase::GetHPEQHeadsetList(TArray<FString>& OutKeys, TArray<
     OutValues = Values;
 }
 
+/* (DIFFERENCE)
 int UImmerseApiHelperBase::GetMaxHPEQEnumIndex()
 {
     SImmerseHeadsetModel* headsets = nullptr;
@@ -628,6 +633,7 @@ int UImmerseApiHelperBase::GetMaxHPEQEnumIndex()
 
     return 0;
 }
+*/
 
 void UImmerseApiHelperBase::SetCosmeticItemState(bool unlocked)
 {

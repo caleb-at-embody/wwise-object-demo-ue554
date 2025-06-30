@@ -140,7 +140,7 @@ class IMMERSEAPIHELPER_API UImmerseApiHelperBase
   static void Terminate();
 
   UFUNCTION(BlueprintCallable, Category = "Immerse")
-  static void SetUserID(FString inUserId);
+  static void SetUserID(FString inUserId, bool bIsUnderage);
 
   UFUNCTION(BlueprintCallable, Category = "Immerse")
   static void ResetUser();
@@ -166,8 +166,9 @@ class IMMERSEAPIHELPER_API UImmerseApiHelperBase
   UFUNCTION(BlueprintCallable, Category = "Immerse")
   static void GetHPEQHeadsetList(TArray<FString>& OutKeys, TArray<FString>& OutValues);
 
-  UFUNCTION(BlueprintCallable, Category = "Immerse")
-  static int GetMaxHPEQEnumIndex();
+  // (DIFFERENCE)
+  // UFUNCTION(BlueprintCallable, Category = "Immerse")
+  // static int GetMaxHPEQEnumIndex();
 
   UFUNCTION(BlueprintCallable, Category = "Immerse")
   static void SetCosmeticItemState(bool unlocked);
