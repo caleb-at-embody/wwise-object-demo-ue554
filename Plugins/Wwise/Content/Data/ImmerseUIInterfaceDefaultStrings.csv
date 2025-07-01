@@ -1,0 +1,43 @@
+GAMEOPTIONSPAGE_FOOTERINFOTEXT_ACTIVETRIAL,"Your free trial is active. Adjust your settings above, and enjoy your personalised immersive experience."
+GAMEOPTIONSPAGE_FOOTERINFOTEXT_ERROR,"Uh oh! Looks like something went wrong. Please toggle Enhanced Headphone Mode off and on, restart the game, or Scan QR Code for more information."
+GAMEOPTIONSPAGE_FOOTERINFOTEXT_FREETRIALAVAILABLE,"Enhanced Headphone Mode brings an immersive and accurate spatial audio experience by analyzing your unique head and ear shape from a selfie video. To try for free, Scan QR Code."
+GAMEOPTIONSPAGE_FOOTERINFOTEXT_FREETRIALENDED,"Your free trial has ended. To hear your Personalised Profile or Headphones, select Purchase Gamepack."
+GAMEOPTIONSPAGE_FOOTERINFOTEXT_IMMERSEUNIVERSAL,"Your free trial has ended and you are listening with a Universal Profile. To hear your Personalised Profile or Headphones, select Purchase Gamepack."
+GAMEOPTIONSPAGE_FOOTERINFOTEXT_IMMERSEUNIVERSALCHILD,"You are listening with a Universal Profile. To purchase the Gamepack Bundle of cosmetics, select Purchase Gamepack."
+GAMEOPTIONSPAGE_FOOTERINFOTEXT_NOUSER,
+GAMEOPTIONSPAGE_FOOTERINFOTEXT_PURCHASED,You own the Immerse Gamepack. Enjoy your immersive personalised spatial audio experience and adjust your settings above.
+GAMEOPTIONSPAGE_FOOTERINFOTEXT_PURCHASEDNOPERSONALIZEDHRTF,"You own the Immerse Gamepack. To Create your Personalised Profile, Scan QR Code above."
+GAMEOPTIONSPAGE_FOOTERINFOTEXT_PURCHASEEXPIRED,"Your license has expired. To hear your Personalised Profile or Headphones, select Purchase Gamepack."
+GAMEOPTIONSPAGE_PRIMARY_CTA_BUTTON_TRIAL_NOT_STARTED,View Setup
+GAMEOPTIONSPAGE_PRIMARY_CTA_BUTTON_PURCHASE,Purchase Gamepack
+GAMEOPTIONSPAGE_PRIMARY_CTA_BUTTON_OWNED,Owned
+GAMEOPTIONSPAGE_SECONDARY_CTA_BUTTON,Choose Headphone
+GAMEOPTIONSPAGE_TERTIARY_CTA_BUTTON,Scan QR Code
+GAMEOPTIONSPAGE_STATUSMESSAGE_TRIAL_STATUS_STARTED,Trial Active - %dd left
+GAMEOPTIONSPAGE_STATUSMESSAGE_TRIAL_STATUS_ENDED,Trial Ended
+GAMEOPTIONSPAGE_STATUSMESSAGE_PURCHASED_STATUS_ENDED,Purchase Ended
+GAMEOPTIONSPAGE_STATUSMESSAGE_SETUP_INCOMPLETE,Setup Incomplete
+GAMEOPTIONSPAGE_STATUSMESSAGE_NONE,
+GAMEOPTIONSPAGE_CREATE_PROFILE_TEXT,Create New Personalised Profile
+GAMEOPTIONSPAGE_MANAGE_PROFILE_TEXT,Manage your Profile
+GAMEOPTIONSPAGE_CREATE_MANAGE_PROFILE_TEXT_NONE,
+GAMEOPTIONSPAGE_EHM_TOGGLEBLOCK_OFF,Off
+GAMEOPTIONSPAGE_EHM_TOGGLEBLOCK_ON,On
+GAMEOPTIONSPAGE_EHM_TOGGLEBLOCK_UNIVERSAL_ON,Universal
+UPSELLPAGE_PRIMARY_CTA_BUTTON_START_TRIAL,Purchase Gamepack Bundle
+UPSELLPAGE_SECONDARY_CTA_BUTTON_START_TRIAL,Try Now for 14 days | Free Trial
+UPSELLPAGE_BODY_TEXT_TRIAL,Turn on Enhanced Headphone Mode and take your Sea of Thieves experience to a whole new level!\n\nWhat you get:\n- Upgraded Personalised Profile\n- Enhanced 360 Degree Precision\n- Coconut Headphone\n- Choose from 100+ Headphone Presets for Ultimate Accuracy
+POPUPPAGE_INSTRUCTION_TEXT_QRCODE_FTU,Scan the QR Code with your mobile phone to setup your Personalised Profile.
+POPUPPAGE_INSTRUCTION_TEXT_QRCODE_FTU_SUCCESS,Your Personalised Profile has successfully been created!
+POPUPPAGE_INSTRUCTION_TEXT_QRCODE_MANAGE,Scan the QR code with your mobile phone to manage your Personalised Profiles.
+POPUPPAGE_INSTRUCTION_TEXT_HEADSET,"You're almost there, optimize your experience by selecting your headphone model."
+POPUPPAGE_CTA_BUTTON_NEXT_STEP,Next Step
+POPUPPAGE_CTA_BUTTON_FINAL_STEP,Confirm Settings
+POPUPPAGE_QRBLOCK_STATUS_PURCHASED,Gamepack Purchased!
+POPUPPAGE_QRBLOCK_STATUS_TRIAL_ACTIVE,Trial Active
+POPUPPAGE_QRBLOCK_STATUS_NONE,
+POPUPPAGE_QRBLOCK_STATUS_ERRORCODE,We have encountered an issue. Please try again. Contact our Technical support if the issue persists. Error code: 
+POPUPPAGE_NOTE_TEXT_QRCODE,Note: Once scanned this may take a few seconds.
+POPUPPAGE_NOTE_TEXT_QRCODE_ERROR,Note: You can try to scan your QR Code again.
+POPUPPAGE_NOTE_TEXT_HEADSET,"Note: if you cannot find your headphone model, select Universal In-Ear monitor, Closed-Back or Open-Back"
+POPUPPAGE_HEADSETBLOCK_CTA_BUTTON,Choose Headphone
