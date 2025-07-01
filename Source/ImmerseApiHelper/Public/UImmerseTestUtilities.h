@@ -33,7 +33,9 @@
 
 ////////////////////////////////////////////////////////////////
 void ImmerseAsyncCallback(const SImmerseApiStatus* inDataStatus, void* inUserData);
-void EhmUIPortalCallback(const SEhmUiParameters* InUiParams);
+
+// (DIFFERENCE)
+// void EhmUIPortalCallback(const SEhmUiParameters* InUiParams);
 
 ////////////////////////////////////////////////////////////////
 USTRUCT(BlueprintType)

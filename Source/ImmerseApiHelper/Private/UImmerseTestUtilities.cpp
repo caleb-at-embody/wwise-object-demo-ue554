@@ -35,9 +35,6 @@
 #include "../../../immerse_plugin_version.inc"
 
 ////////////////////////////////////////////////////////////////
-DECLARE_LOG_CATEGORY_EXTERN(____LOG_IMMERSE_INTEGRATION_HELPER____, Log, All);
-
-////////////////////////////////////////////////////////////////
 UImmerseTestUtilities   *UImmerseTestUtilities::SingletonInstance = nullptr;
 FString                 UImmerseTestUtilities::QRImagePath;
 FString                 UImmerseTestUtilities::LatestQrCodeUrl;

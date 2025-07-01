@@ -17,182 +17,87 @@
 
 #include "Engine/Engine.h"
 #include "UObject/NoExportTypes.h"
+#include "Components/ComboBoxString.h"
 
-// +embody_internal
-#include <AK/Plugin/ImmerseAsyncTypes.h>
 #include "HttpModule.h"
 #include "Interfaces/IHttpRequest.h"
 #include "Interfaces/IHttpResponse.h"
 #include "Json.h"
 #include "JsonUtilities.h"
-// -embody_internal
+
+#include <AK/Plugin/ImmerseAsyncTypes.h>
+#include <AK/Plugin/ImmerseUITypes.h>
 
 #include "ImmerseApiHelperBase.generated.h"
 
+////////////////////////////////////////////////////////////////
+DECLARE_LOG_CATEGORY_EXTERN(____LOG_IMMERSE_INTEGRATION_HELPER____, Log, All);
+
+////////////////////////////////////////////////////////////////
 UENUM(BlueprintType)
 // Kept in sync with ImmerseAsyncTypes.h
 enum class ESpatialAudioModeEnum : uint8
 {
     IMMERSE_PERSONALIZED  = SPATIAL_AUDIO_MODE::IMMERSE_PERSONALIZED     UMETA(DisplayName = "Personalized"),
+    // (DIFFERENCE)
     // IMMERSE_UNIVERSAL     = SPATIAL_AUDIO_MODE::IMMERSE_UNIVERSAL        UMETA(DisplayName = "Universal"),
     IMMERSE_STEREODOWNMIX = SPATIAL_AUDIO_MODE::IMMERSE_STEREODOWNMIX    UMETA(DisplayName = "Stereo Downmix")
 };
 
+////////////////////////////////////////////////////////////////
 UCLASS()
-class USingletonManager : public UObject {
-  GENERATED_BODY()
+class IMMERSEAPIHELPER_API UImmerseApiHelperBase : public UBlueprintFunctionLibrary
+{
+    GENERATED_BODY()
 
 public:
-  UFUNCTION(BlueprintCallable, Category = "Singleton")
-  static USingletonManager *GetInstance();
-  static void DestroyInstance();
-  void SetQRImageFilePath(const FString &FilePath);
-  void SetQRCodeUrl(const FString& qrCodeUrl);
-  void SetStatusMessage(const FString &CallType, const FString &MessageHeadline,
-                        const FString &MessageBody, const FString &LicenseType,
-                        int LicenseDaysRemaining, const FString &SpatialAudioMode, const FString &ProfileName, const FString &ImmerseStatus, const FString &UserState,
-                        const FString& cosmeticItemState,
-                        const FString& pingServerForLicenseStatus,
-                        const FString& productNameForServerAPI);
 
-  UFUNCTION(BlueprintCallable, Category = "Singleton")
-  FString GetQRFilePath(FString& OutHash);
+    // ImmerseInterfaceAsync.h
 
-  UFUNCTION(BlueprintCallable, Category = "Singleton")
-  bool ProcessQRImageUpdate(FString& QrCodePath, FString& QrCodeFileHash, const FString& NewPath, const FString& NewHash);
+    UFUNCTION(BlueprintCallable, Category = "ImmerseInterfaceAsync")
+    static void Initialize();
 
-  UFUNCTION(BlueprintCallable, Category = "Singleton")
-  FString GetLastCallType();
+    UFUNCTION(BlueprintCallable, Category = "ImmerseInterfaceAsync")
+    static void Terminate();
 
-  UFUNCTION(BlueprintCallable, Category = "Singleton")
-  FString GetStatusCodeMessageHeadline();
+    UFUNCTION(BlueprintCallable, Category = "ImmerseInterfaceAsync")
+    static void SetUserID(FString inUserId, bool isUnderage);
 
-  UFUNCTION(BlueprintCallable, Category = "Singleton")
-  FString GetStatusCodeMessageBody();
+    UFUNCTION(BlueprintCallable, Category = "ImmerseInterfaceAsync")
+    static void ResetUser();
 
-  UFUNCTION(BlueprintCallable, Category = "Singleton")
-  FString GetStatusCodeMessageLicenseType();
+    UFUNCTION(BlueprintCallable, Category = "ImmerseInterfaceAsync")
+    static void CheckUserStatus();
 
-  UFUNCTION(BlueprintCallable, Category = "Singleton")
-  int GetStatusCodeMessageLicenseDaysRemaining();
+    UFUNCTION(BlueprintCallable, Category = "ImmerseInterfaceAsync")
+    static void EnableImmerse(ESpatialAudioModeEnum mode);
 
-  UFUNCTION(BlueprintCallable, Category = "Singleton")
-  FString GetStatusSpatialAudioMode();
+    UFUNCTION(BlueprintCallable, Category = "ImmerseInterfaceAsync")
+    static void InitializeCommerce(int mStore, const FString& sonyUserIdAsString);
 
-  UFUNCTION(BlueprintCallable, Category = "Singleton")
-  FString GetStatusProfileName();
+    UFUNCTION(BlueprintCallable, Category = "ImmerseInterfaceAsync")
+    static void LaunchInAppPurchase();
 
-  UFUNCTION(BlueprintCallable, Category = "Singleton")
-  static void SetVerifyPurchaseResponseAsString(const FString& InString);
+    UFUNCTION(BlueprintCallable, Category = "ImmerseInterfaceAsync")
+    static void EnableHPEQ(const FString& idAsString);
 
-  UFUNCTION(BlueprintCallable, Category = "Singleton")
-  FString GetStatusImmerseStatus();
+    UFUNCTION(BlueprintCallable, Category = "ImmerseInterfaceAsync")
+    static void SetCosmeticItemState(bool unlocked);
 
-  UFUNCTION(BlueprintCallable, Category = "Singleton")
-  FString GetStatusUserState();
+    // ImmerseUIInterface.h
 
-  UFUNCTION(BlueprintCallable, Category = "Singleton")
-  FString GetVerifyPurchaseResponseAsString();
+    UFUNCTION(BlueprintCallable, Category = "ImmerseUIInterface")
+    static void OnPurchaseRequested();
 
-  UFUNCTION(BlueprintCallable, Category = "Singleton")
-  FString GetStatusCosmeticItemState();
+    UFUNCTION(BlueprintCallable, Category = "ImmerseUIInterface")
+    static void OnHeadsetIdRequested(const FString& headsetIdAsString);
 
-  UFUNCTION(BlueprintCallable, Category = "Singleton")
-  FString GetStatusPingForLicenseStatus();
+    UFUNCTION(BlueprintCallable, Category = "ImmerseUIInterface")
+    static void OnEhmToggleRequested(const FString& inSpatialAudioModeAsString);
 
-  UFUNCTION(BlueprintCallable, Category = "Singleton")
-  FString GetStatusProductNameForServerAPI();
+    UFUNCTION(BlueprintCallable, Category = "ImmerseUIInterface")
+    static void SetLocalizationDataSource(const FString& inImmersePath);
 
-
-private:
-  static USingletonManager *SingletonInstance;
-  static FString QRImagePath;
-  static FString LastCallType;
-  static FString StatusCodeMessageHeadline;
-  static FString StatusCodeMessageBody;
-  static FString StatusCodeMessageLicenseType;
-  static FString StatusSpatialAudioMode;
-  static FString StatusProfileName;
-  static FString StatusImmerseStatus;
-  static FString StatusUserState;
-  static FString StatusCosmeticItemState;
-  static FString StatusPingServerForLicenseStatus;
-  static FString StatusProductNameForServerAPI;
-  static int StatusCodeMessageLicenseDaysRemaining;
-  static FString VerifyPurchaseNetworkCallResponse;
-public:
-  bool AllowDrawingQRCodeImage{false};
-  static FString LatestQrCodeUrl;
-  static bool LatestQrCodeUrlReported;
-};
-/**
- *
- */
-UCLASS()
-class IMMERSEAPIHELPER_API UImmerseApiHelperBase
-    : public UBlueprintFunctionLibrary {
-  GENERATED_BODY()
-
-  UFUNCTION(BlueprintCallable, Category = "Immerse")
-  static void Initialize();
-
-  UFUNCTION(BlueprintCallable, Category = "Immerse")
-  static void Terminate();
-
-  UFUNCTION(BlueprintCallable, Category = "Immerse")
-  static void SetUserID(FString inUserId, bool bIsUnderage);
-
-  UFUNCTION(BlueprintCallable, Category = "Immerse")
-  static void ResetUser();
-
-  UFUNCTION(BlueprintCallable, Category = "Immerse")
-  static void CheckUserStatus();
-
-  UFUNCTION(BlueprintCallable, Category = "Immerse")
-  static void EnableImmerse(ESpatialAudioModeEnum mode);
-
-  UFUNCTION(BlueprintCallable, Category = "Immerse")
-  static void InitializeCommerce();
-
-  UFUNCTION(BlueprintCallable, Category = "Immerse")
-  static void LaunchInAppPurchase();
-
-  UFUNCTION(BlueprintCallable, Category = "Immerse")
-  static void GetVersionAlt(FString& pluginVersion, FString& GTEnabled);
-
-  UFUNCTION(BlueprintCallable, Category = "Immerse")
-  static void EnableHPEQ(const FString& idAsString);
-
-  UFUNCTION(BlueprintCallable, Category = "Immerse")
-  static void GetHPEQHeadsetList(TArray<FString>& OutKeys, TArray<FString>& OutValues);
-
-  // (DIFFERENCE)
-  // UFUNCTION(BlueprintCallable, Category = "Immerse")
-  // static int GetMaxHPEQEnumIndex();
-
-  UFUNCTION(BlueprintCallable, Category = "Immerse")
-  static void SetCosmeticItemState(bool unlocked);
-
-  // Demonstrates an HTTP request to Embody's server for purchase verification (see "Cosmetic item purchase flow" doc)
-  UFUNCTION(BlueprintCallable, Category = "Immerse")
-  static void VerifyPurchase(const FString& ClientKey, const FString& ProductName,
-                             const FString& ProductVersion, const FString& OnboardUserId);
-
-  UFUNCTION(BlueprintCallable, Category = "Immerse")
-  static bool GetLatestQrCode(FString& output);
-
-public:
-  static void UpdateQRImageFilePath(const FString &FilePath);
-  static void UpdateStatusMessage(const FString &CallType,
-                                  const FString &MessageHeadline,
-                                  const FString &MessageBody,
-                                  const FString &LicenseType,
-                                  int LicenseDaysRemaining,
-                                  const FString &SpatialAudioMode,
-                                  const FString &ProfileName,
-                                  const FString &ImmerseStatus,
-                                  const FString &UserState,
-                                  const FString& cosmeticItemState,
-                                  const FString& pingServerForLicenseStatus,
-                                  const FString& productNameForServerAPI);
+    UFUNCTION(BlueprintCallable, Category = "ImmerseUIInterface")
+    static void ToggleUserImagePolling(bool inEnable);
 };
