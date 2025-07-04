@@ -72,6 +72,10 @@ public:
 
     ////
 
+    virtual void NativeTick(const FGeometry& MyGeometry, float InDeltaTime) override;
+
+    ////
+
     UFUNCTION(BlueprintCallable, Category = "ImmerseDataReflection")
     void ToggleReflectionDisplay() {
         ReflectionDisplayEnabled = !ReflectionDisplayEnabled;

@@ -28,6 +28,9 @@
 #include <AK/Plugin/ImmerseAsyncTypes.h>
 #include <AK/Plugin/ImmerseUITypes.h>
 
+#include "Wwise/WwiseSoundEngine_2023_1.h"
+#include "Wwise/EmbodyVRImmerse_WwiseUE.h"
+
 #include "ImmerseApiHelperBase.generated.h"
 
 ////////////////////////////////////////////////////////////////
@@ -43,6 +46,35 @@ enum class ESpatialAudioModeEnum : uint8
     // IMMERSE_UNIVERSAL     = SPATIAL_AUDIO_MODE::IMMERSE_UNIVERSAL        UMETA(DisplayName = "Universal"),
     IMMERSE_STEREODOWNMIX = SPATIAL_AUDIO_MODE::IMMERSE_STEREODOWNMIX    UMETA(DisplayName = "Stereo Downmix")
 };
+
+////////////////////////////////////////////////////////////////
+class FStaticImmerseEnginePathInitializer
+{
+    FString ImmerseDllPath;
+
+public:
+    FStaticImmerseEnginePathInitializer()
+    {
+#if PLATFORM_WINGDK
+        ImmerseDllPath = FPaths::ProjectDir() + "Plugins/Wwise/ThirdParty/ImmerseEngine/WinGC_vc170/Release/";
+#elif PLATFORM_XSX
+        ImmerseDllPath = FPaths::ProjectDir() + "Plugins/Wwise/ThirdParty/ImmerseEngine/XboxSeriesX_vc170/Release/";
+#elif PLATFORM_PS5
+        ImmerseDllPath = "/workspace/prx";
+#else
+        ImmerseDllPath = FPaths::ProjectDir() + "Plugins/Wwise/ThirdParty/ImmerseEngine/x64_vc170/Release/";
+#endif
+        EmbodyVRImmerse_WwiseUE::SetImmerseEnginePath(ImmerseDllPath);
+        UE_LOG(____LOG_IMMERSE_INTEGRATION_HELPER____, Log, TEXT("Immerse Engine DLLs in: %s"), *ImmerseDllPath);
+    }
+
+    const FString& GetImmerseDllPath() const {
+        return ImmerseDllPath;
+    }
+};
+
+// Static object that triggers the function call before main()
+static FStaticImmerseEnginePathInitializer StaticInit;
 
 ////////////////////////////////////////////////////////////////
 UCLASS()

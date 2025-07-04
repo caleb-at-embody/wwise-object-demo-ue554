@@ -17,6 +17,8 @@
 #include "Styling/CoreStyle.h"
 #include "Rendering/DrawElements.h"
 
+#include "ImmerseTypesReflection_generated.h"
+
 #pragma warning(push)
 #pragma warning(disable : 4996)
 
@@ -201,6 +203,33 @@ void UImmerseTestAppWidget::LockStoreSelectionCombo(bool locked)
 FString UImmerseTestAppWidget::GetSelectedStore()
 {
     return StoreSelectionCombo->GetSelectedOption();
+}
+
+////////////////////////////////////////////////////////////////
+void ImmerseAsyncCallback_Test(const SImmerseApiStatus* inDataStatus, void* inUserData)
+{
+    if (inDataStatus)
+    {
+        auto str = to_wstring(inDataStatus->mStatus);
+        UE_LOG(LogTemp, Log, TEXT("ImmerseAsyncCallback_Test %s"), str);
+    }
+    else
+    {
+        UE_LOG(LogTemp, Log, TEXT("ImmerseAsyncCallback_Test inDataStatus is NULL"));
+    }
+}
+
+bool done = false;
+
+////////////////////////////////////////////////////////////////
+void UImmerseTestAppWidget::NativeTick(const FGeometry& MyGeometry, float InDeltaTime)
+{
+    Super::NativeTick(MyGeometry, InDeltaTime);
+    if (!done)
+    {
+        done = EmbodyVRImmerse_WwiseUE::InitializeImmerse(StaticInit.GetImmerseDllPath(), "", ImmerseAsyncCallback_Test, nullptr);
+        UE_LOG(LogTemp, Error, TEXT("**** NativeTick %d"), done);
+    }
 }
 
 ////////////////////////////////////////////////////////////////
