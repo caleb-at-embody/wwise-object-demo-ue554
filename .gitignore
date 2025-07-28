@@ -98,3 +98,9 @@ Platforms/PS5/Build/FileOpenOrder/EditorOpenOrder.log
 Platforms/XSX/Build/FileOpenOrder/CookerOpenOrder.log
 
 Platforms/XSX/Build/FileOpenOrder/EditorOpenOrder.log
+
+Utilities/reflect/x64/
+
+Utilities/reflect/reflect/x64/
+
+!reflect.exe

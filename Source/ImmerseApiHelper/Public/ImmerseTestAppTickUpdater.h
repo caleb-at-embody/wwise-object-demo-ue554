@@ -15,30 +15,29 @@
 #include "GameFramework/Actor.h"
 #include "Engine/Texture2D.h"
 
-#include "ImmerseImageLoader.generated.h"
+#include "ImmerseTestAppTickUpdater.generated.h"
 
 UCLASS()
-class IMMERSEAPIHELPER_API AImmerseImageLoader : public AActor
+class IMMERSEAPIHELPER_API AImmerseTestAppTickUpdater : public AActor
 {
     GENERATED_BODY()
+    
 public:
-    AImmerseImageLoader();
+    AImmerseTestAppTickUpdater();
 
-    UFUNCTION(BlueprintCallable, Category = "UI") 
-    UTexture2D * UpdateTexture(const FString& TexturePath);
+    UFUNCTION(BlueprintCallable, Category = "ImmerseTestAppTickUpdater")
+    UTexture2D* LoadTextureFromFile(const FString TexturePath);
     
-    UFUNCTION(BlueprintCallable, Category = "UI") 
-    bool ResaveAsJpeg(const FString& TexturePath);
-
-    UFUNCTION(BlueprintCallable, Category = "UI") 
-    UTexture2D* GenerateQRCode(const FString& StringToEncode);
+    UFUNCTION(BlueprintCallable, Category = "ImmerseTestAppTickUpdater")
+    bool ResaveAsJpeg(const FString TexturePath, FString& outFileName);
     
-    UFUNCTION(BlueprintCallable, Category = "UI")
+    UFUNCTION(BlueprintCallable, Category = "ImmerseTestAppTickUpdater")
     bool GenerateQRCodeAsJpeg(const FString StringToEncode, FString& outFileName);
+
 protected:
     virtual void BeginPlay() override;
     UTexture2D* LoadTextureFromPath(const FString& Path);
 
-    UPROPERTY(BlueprintReadOnly, Category = "UI")
+    UPROPERTY(BlueprintReadOnly, Category = "ImmerseTestAppTickUpdater")
     UTexture2D* MyTexture;
 };
