@@ -56,6 +56,7 @@ UImmerseTestUtilities *UImmerseTestUtilities::GetInstance()
 }
 
 ////////////////////////////////////////////////////////////////
+/*
 FCriticalSection* UImmerseTestUtilities::GetCriticalSection()
 {
     if (IsEngineExitRequested())
@@ -64,6 +65,7 @@ FCriticalSection* UImmerseTestUtilities::GetCriticalSection()
     }
     return &Mutex;
 }
+*/
 
 ////////////////////////////////////////////////////////////////
 void UImmerseTestUtilities::DestroyInstance()
@@ -287,9 +289,9 @@ FString UImmerseTestUtilities::GetUtilizedStore()
 }
 
 ////////////////////////////////////////////////////////////////
+/*
 void UImmerseTestUtilities::ReflectPortalData(const SEhmUiParameters* InDataRaw)
 {
-    /* (DIFFERENCE)
     ReflectedPortalData = reflect_SEhmUiParameters(InDataRaw);
-    */
 }
+*/

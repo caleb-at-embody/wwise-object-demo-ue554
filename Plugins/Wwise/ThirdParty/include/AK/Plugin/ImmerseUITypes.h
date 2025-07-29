@@ -21,107 +21,105 @@ typedef char ImmerseChar;
 
 // Banner or message type
 typedef enum {
-    EHM_UI_STATUS_NONE,
-    EHM_UI_STATUS_INFO,
-    EHM_UI_STATUS_WARNING,
-    EHM_UI_STATUS_ERROR
+  EHM_UI_STATUS_NONE,
+  EHM_UI_STATUS_INFO,
+  EHM_UI_STATUS_WARNING,
+  EHM_UI_STATUS_ERROR
 } EHM_UI_STATUS_TYPE;
 
 // State of toggle switch
 typedef enum {
-    EHM_TOGGLE_STATE_UNKNOWN,
-    EHM_TOGGLE_STATE_ON,
-    EHM_TOGGLE_STATE_OFF
+  EHM_TOGGLE_STATE_UNKNOWN,
+  EHM_TOGGLE_STATE_ON,
+  EHM_TOGGLE_STATE_OFF
 } EHM_TOGGLE_STATE;
 
 // Defines what action a button should trigger
 typedef enum {
-    EHM_CTA_NONE,
-    EHM_CTA_PURCHASE,
-    EHM_CTA_NAVIGATE_TO_CONFIG,
-    EHM_CTA_SWITCH_TO_UNIVERSAL
+  EHM_CTA_NONE,
+  EHM_CTA_PURCHASE,
+  EHM_CTA_NAVIGATE_TO_UPSELL,
+  EHM_CTA_NAVIGATE_TO_SETUP_QR,
+  EHM_CTA_NAVIGATE_TO_SETUP_HEADSET,
+  EHM_CTA_NAVIGATE_TO_HEADSET_SELECTOR,
+  EHM_CTA_NAVIGATE_TO_GAME_OPTIONS
 } EHM_CTA_ACTION;
 
 // Represents a UI button
 typedef struct {
-    bool mVisible;
-    bool mEnabled;
-    const char* mLabel;
-    EHM_CTA_ACTION mAction;
+  bool mVisible;
+  bool mEnabled;
+  const ImmerseWideChar *mLabel;
+  EHM_CTA_ACTION mAction;
 } SEhmUiButton;
-
-// Represents a dropdown menu with options
-typedef struct {
-    const char** mOptions;
-    int mOptionCount;
-} SEhmUiDropdown;
-
-// Represents a dropdown menu and its associated instruction text
-typedef struct {
-    bool mVisible;
-    const char* mInstructionText;
-    SEhmUiDropdown mHeadsetDropdown;
-} SEhmHeadsetBlock;
 
 // Represents a generic block of visible text
 typedef struct {
-    bool mVisible;
-    const char* mText;
+  bool mVisible;
+  const ImmerseWideChar *mText;
 } SEhmUiTextBlock;
-
-// Represents a QR code and its associated instruction text
-typedef struct {
-    bool mVisible;
-    const char* mInstructionText;
-    const char* mQrCodeUrl;
-} SEhmQRCodeBlock;
 
 // Represents a banner or message with a type (info, warning, etc.)
 typedef struct {
-    bool mVisible;
-    const char* mMessage;
-    const char* mMessageDetails;
-    EHM_UI_STATUS_TYPE mType;
+  bool mVisible;
+  const ImmerseWideChar *mMessage;
+  EHM_UI_STATUS_TYPE mType;
 } SEhmUiStatusMessage;
 
-// Represents all components on the main landing page
+// Represents the headset block (setup step 2) with text and button
 typedef struct {
-    SEhmUiStatusMessage mStatusMessage;
-    SEhmUiButton mPrimaryCtaButton;
-    SEhmUiButton mSecondaryCtaButton;
-} SEhmUiMainPage;
+  bool mVisible;
+  const ImmerseWideChar *mInstructionText;
+  const ImmerseWideChar *mNoteText;
+  SEhmUiButton mPrimaryCtaButton;
+  SEhmUiButton mSecondaryCtaButton;
+} SEhmUiSetupHeadsetBlock;
 
-// Represents the EHM Toggle block and its associated instruction text
+// Represents the QR-code block (setup step 1) and its status text
 typedef struct {
-    bool mVisible;
-    const char* mInstructionText;
-    EHM_TOGGLE_STATE mToggleState;
+  bool mVisible;
+  const ImmerseWideChar *mInstructionText;
+  const ImmerseWideChar *mNoteText;
+  SEhmUiStatusMessage mStatusMessage;
+  const ImmerseChar *mQrCodeUrl;
+  SEhmUiButton mCtaButton;
+} SEhmUiSetupQRBlock;
+
+// Represents the Setup popup that contains both step 1 and step 2 blocks
+typedef struct {
+  SEhmUiSetupQRBlock mQrBlock;
+  SEhmUiSetupHeadsetBlock mHeadsetBlock;
+} SEhmUiSetupPopup;
+
+// Represents all components on the Upsell page
+typedef struct {
+  const ImmerseWideChar *mUpsellBodyText;
+  SEhmUiButton mPrimaryCtaButton;
+  SEhmUiButton mSecondaryCtaButton;
+} SEhmUiUpsellPage;
+
+// Represents the EHM Toggle block and its associated status text
+typedef struct {
+  bool mVisible;
+  bool mEnabled;
+  const ImmerseWideChar *mToggleText;
+  EHM_TOGGLE_STATE mToggleState;
 } SEhmToggleBlock;
-
-// Represents all components on the configuration page
-typedef struct {
-    SEhmQRCodeBlock mQrCodeBlock;
-    SEhmHeadsetBlock mHeadsetBlock;
-    SEhmToggleBlock mEhmToggleBlock;
-    SEhmUiTextBlock mPersonalizationStatusText;
-    SEhmUiStatusMessage mStatusMessage;
-    SEhmUiButton mCtaButton;
-} SEhmUiConfigPage;
-
-typedef struct {
-    const char *mText;
-} SEhmUiGameOptionsPage;
 
 // Top-level struct passed to the game to render the full UI
 typedef struct {
-    const char* mTitleText;    // "Enhanced Headphone Mode Portal"
-    SEhmUiGameOptionsPage mGameOptionsPage;
-    SEhmUiMainPage mMainPage;
-    SEhmUiConfigPage mConfigPage;
-    SEhmUiTextBlock mBackButtonHint;
+  SEhmToggleBlock mEhmToggleBlock;
+  SEhmUiUpsellPage mEhmUpsellPage;
+  SEhmUiSetupPopup mEhmUiSetupPopup;
+  SEhmUiStatusMessage mStatusMessage;
+  const ImmerseWideChar *mCreateOrManageProfileText;
+  SEhmUiTextBlock mFooterInfoText;
+  SEhmUiButton mPrimaryCtaButton;
+  SEhmUiButton mSecondaryCtaButton;
+  SEhmUiButton mTertiaryCtaButton;
 } SEhmUiParameters;
 
-typedef void (*UICallback)(const SEhmUiParameters*);
+typedef void (*UICallback)(const SEhmUiParameters *);
 
 #ifdef __cplusplus
 }

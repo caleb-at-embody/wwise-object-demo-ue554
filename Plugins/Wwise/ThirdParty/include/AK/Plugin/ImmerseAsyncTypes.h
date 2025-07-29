@@ -36,10 +36,9 @@ typedef enum {
 } IMMERSE_RESULT;
 
 // Asynchronous result types.
-typedef enum
-{
-  IMMERSE_STATUS_SUCCESS = 0,                          // Operation was successful
-  IMMERSE_STATUS_FAIL = 1,                             // Failed due to a miscellaneous error
+typedef enum {
+  IMMERSE_STATUS_SUCCESS = 0,                           // Operation was successful
+  IMMERSE_STATUS_FAIL = 1,                              // Failed due to a miscellaneous error
   IMMERSE_STATUS_NOT_INSTALLED = 2,                     // Immerse API library has not been found on the disk or cannot be loaded by the plugin
   IMMERSE_STATUS_DEFAULT = 3,                           // First time user
   IMMERSE_STATUS_NO_USER_ID = 4,                        // User ID has not been successfully sent to the Immerse API library
@@ -48,26 +47,17 @@ typedef enum
   IMMERSE_STATUS_NOT_AUTHORIZED = 7,                    // Product is not authorized to use the Immerse plugin
   IMMERSE_STATUS_NO_LICENSE = 8,                        // No Embody license has been assigned to the current user
   IMMERSE_STATUS_LICENSE_EXPIRED = 9,                   // Current Embody license has expired
-  IMMERSE_STATUS_NO_IMAGE_DISABLED = 10,                 // Ear image not submitted, audio cannot be personalized
-  IMMERSE_STATUS_HRTF_DATA_ERROR = 11,                   // Error downloading, saving, or reading personalized HRTF from disk
+  IMMERSE_STATUS_NO_IMAGE_DISABLED = 10,                // Ear image not submitted, audio cannot be personalized
+  IMMERSE_STATUS_HRTF_DATA_ERROR = 11,                  // Error downloading, saving, or reading personalized HRTF from disk
   IMMERSE_STATUS_PERSONALIZED_READY_DISABLED = 12,      // Personalized HRTF data has been downloaded, personalization is ready to be enabled
   IMMERSE_STATUS_ENABLED = 13,                          // Personalized spatial audio is enabled
   IMMERSE_STATUS_HPEQ_ENABLED = 14,                     // Personalized spatial audio and HPEQ is enabled
   IMMERSE_STATUS_PROCESSING = 15,                       // Immerse plugin is busy processing data
   IMMERSE_STATUS_NEW_HRTF = 16,                         // Personalized HRTF update is available
-  IMMERSE_STATUS_DATA_STARTED = 17,                     // Function call started
-  IMMERSE_STATUS_DATA_ONBOARDING = 18,                  // Creating a new user
-  IMMERSE_STATUS_DATA_AUTHORIZING = 19,                 // Authorizing user
-  IMMERSE_STATUS_DATA_PREPARING_DOWNLOAD = 20,          // Preparing to download HRTF
-  IMMERSE_STATUS_DATA_DOWNLOADING = 21,                 // Now downloading new HRTF
-  IMMERSE_STATUS_DATA_FINISHED = 22,                    // Function call finished
-  IMMERSE_STATUS_FAIL_NETWORK = 23,                     // Failed due to a network error
-  IMMERSE_STATUS_FAIL_DOWNLOAD = 24,                    // Failed while trying to download user data
-  IMMERSE_STATUS_FAIL_SAVE = 25,                        // Failed while trying to save user data
-  IMMERSE_STATUS_FAIL_SETUSERID_IMMERSE_ENABLED = 26,   // Set User ID failed because Immerse was enabled
-  IMMERSE_STATUS_FAIL_SETUSERID_SAME_USER = 27,         // Set User ID failed because it was called with the same user
-  IMMERSE_STATUS_FAIL_RESETUSER_IMMERSE_ENABLED = 28,   // Reset failed because Immerse was enabled
-  IMMERSE_STATUS_INVALID = 29                           // Invalid.
+  IMMERSE_STATUS_FAIL_SETUSERID_IMMERSE_ENABLED = 17,   // Set User ID failed because Immerse was enabled
+  IMMERSE_STATUS_FAIL_SETUSERID_SAME_USER = 18,         // Set User ID failed because it was called with the same user
+  IMMERSE_STATUS_FAIL_RESETUSER_IMMERSE_ENABLED = 19,   // Reset failed because Immerse was enabled
+  IMMERSE_STATUS_INVALID = 20,                          // Invalid.
 } IMMERSE_STATUS;
 
 // Simplified User State (license + hrtf info)
@@ -84,7 +74,8 @@ typedef enum {
   IMMERSE_PURCHASED_HPEQ_ENABLED = 9,
   IMMERSE_PURCHASED_LICENSE_EXPIRED = 10,
   IMMERSE_USER_UNDERAGE = 11,
-  IMMERSE_ERROR = 12
+  IMMERSE_ERROR = 12,
+  IMMERSE_FREE_TRIAL_AVAILABLE = 13,
 } IMMERSE_USER_STATE;
 
 typedef enum {
@@ -164,8 +155,7 @@ typedef enum {
 
 // Immerse User Status Info
 typedef struct {
-  const char *mStatusMessageBody;
-  const char *mStatusMessageHeadline;
+  const char* mStatusCode;
   const char *mLicenseType;
   int mLicenseDaysRemaining;
   const ImmersePath *mQRCodeFilePath;
@@ -181,10 +171,10 @@ typedef struct {
   const char *mGameLanguage;
   int mAudioBlockSize;
   int mAudioSampleRate;
-  int mNumSupportedChannelConfigs;
-  CHANNEL_CONFIG mSupportedChannelConfigs[IMMERSE_AMBISONIC_INVALID];
   const ImmersePath *mImmerseDllPath;
   const ImmersePath *mDataStoragePath;
+  int mNumSupportedChannelConfigs;
+  CHANNEL_CONFIG mSupportedChannelConfigs[IMMERSE_AMBISONIC_INVALID];
 } SImmerseInit;
 
 typedef struct {

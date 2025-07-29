@@ -30,16 +30,26 @@ void ImmerseAsyncCallback(const SImmerseApiStatus* inDataStatus, void* inUserDat
             inDataStatus->mStatus);
 
         UE_LOG(____LOG_IMMERSE_INTEGRATION_HELPER____, Log,
+            TEXT("Status Code: %s"),
+            inDataStatus->mStatusInfo.mStatusCode
+            ? UTF8_TO_TCHAR(inDataStatus->mStatusInfo.mStatusCode)
+            : TEXT("N/A"));
+
+        /*
+        UE_LOG(____LOG_IMMERSE_INTEGRATION_HELPER____, Log,
             TEXT("Status Message Headline: %s"),
             inDataStatus->mStatusInfo.mStatusMessageHeadline
             ? UTF8_TO_TCHAR(inDataStatus->mStatusInfo.mStatusMessageHeadline)
             : TEXT("N/A"));
+        */
 
+        /*
         UE_LOG(____LOG_IMMERSE_INTEGRATION_HELPER____, Log,
             TEXT("Status Message Body: %s"),
             inDataStatus->mStatusInfo.mStatusMessageBody
             ? UTF8_TO_TCHAR(inDataStatus->mStatusInfo.mStatusMessageBody)
             : TEXT("N/A"));
+        */
 
         UE_LOG(____LOG_IMMERSE_INTEGRATION_HELPER____, Log,
             TEXT("License Type: %s"),
@@ -89,8 +99,9 @@ void ImmerseAsyncCallback(const SImmerseApiStatus* inDataStatus, void* inUserDat
 
         IMMERSE_API_CALL_TYPE callType = inDataStatus->mApiCallType;
         FString callTypeString = to_string(callType);
-        FString messageHeadline = "";
-        FString messageBody = "";
+        // FString messageHeadline = "";
+        // FString messageBody = "";
+        FString statusCode = "";
         FString licenseType = "";
         FString profileName = "";
         FString spatialAudioMode = "";
@@ -102,11 +113,13 @@ void ImmerseAsyncCallback(const SImmerseApiStatus* inDataStatus, void* inUserDat
         FString pingServerForLicenseStatus = "";
         FString productNameForServerAPI = "";
 
-        if (inDataStatus->mStatusInfo.mStatusMessageHeadline != nullptr &&
-            inDataStatus->mStatusInfo.mStatusMessageBody != nullptr)
+        // if (inDataStatus->mStatusInfo.mStatusMessageHeadline != nullptr &&
+        //     inDataStatus->mStatusInfo.mStatusMessageBody != nullptr)
+        if (inDataStatus->mStatusInfo.mStatusCode != nullptr)
         {
-            messageHeadline = UTF8_TO_TCHAR(inDataStatus->mStatusInfo.mStatusMessageHeadline);
-            messageBody = UTF8_TO_TCHAR(inDataStatus->mStatusInfo.mStatusMessageBody);
+            // messageHeadline = UTF8_TO_TCHAR(inDataStatus->mStatusInfo.mStatusMessageHeadline);
+            // messageBody = UTF8_TO_TCHAR(inDataStatus->mStatusInfo.mStatusMessageBody);
+            statusCode = UTF8_TO_TCHAR(inDataStatus->mStatusInfo.mStatusCode);
             licenseType = UTF8_TO_TCHAR(inDataStatus->mStatusInfo.mLicenseType);
             licenseDaysRemaining = inDataStatus->mStatusInfo.mLicenseDaysRemaining;
             spatialAudioMode = to_string(inDataStatus->mStatusInfo.mSpatialAudioMode);
@@ -129,8 +142,9 @@ void ImmerseAsyncCallback(const SImmerseApiStatus* inDataStatus, void* inUserDat
 
         FStatusMessageContents message;
         message.LastCallType = callTypeString;
-        message.MessageHeadline = messageHeadline;
-        message.MessageBody = messageBody;
+        // message.MessageHeadline = messageHeadline;
+        // message.MessageBody = messageBody;
+        message.StatusCode = statusCode;
         message.MessageLicenseType = licenseType;
         message.LicenseDaysRemaining = FString::Printf(TEXT("%d"), licenseDaysRemaining);
         message.SpatialAudioMode = spatialAudioMode;

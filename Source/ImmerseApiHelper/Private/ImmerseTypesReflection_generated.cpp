@@ -24,7 +24,8 @@ const char* to_string(IMMERSE_USER_STATE val) {
         case IMMERSE_PURCHASED_LICENSE_EXPIRED: return "IMMERSE_PURCHASED_LICENSE_EXPIRED";
         case IMMERSE_USER_UNDERAGE: return "IMMERSE_USER_UNDERAGE";
         case IMMERSE_ERROR: return "IMMERSE_ERROR";
-        default: return "<unknown>";
+        case IMMERSE_FREE_TRIAL_AVAILABLE: return "IMMERSE_FREE_TRIAL_AVAILABLE";
+        default: return "<unknown_in_IMMERSE_USER_STATE>";
     }
 }
 
@@ -32,7 +33,7 @@ const char* to_string(IMMERSE_RESULT val) {
     switch(val) {
         case IMMERSE_SUCCESS: return "IMMERSE_SUCCESS";
         case IMMERSE_FAIL: return "IMMERSE_FAIL";
-        default: return "<unknown>";
+        default: return "<unknown_in_IMMERSE_RESULT>";
     }
 }
 
@@ -48,7 +49,7 @@ const char* to_string(IMMERSE_API_CALL_TYPE val) {
         case IMMERSE_API_CALL_INITIALIZECOMMERCE: return "IMMERSE_API_CALL_INITIALIZECOMMERCE";
         case IMMERSE_API_CALL_ENABLEHPEQ: return "IMMERSE_API_CALL_ENABLEHPEQ";
         case IMMERSE_API_CALL_SETCOSMETICITEMSTATE: return "IMMERSE_API_CALL_SETCOSMETICITEMSTATE";
-        default: return "<unknown>";
+        default: return "<unknown_in_IMMERSE_API_CALL_TYPE>";
     }
 }
 
@@ -71,20 +72,11 @@ const char* to_string(IMMERSE_STATUS val) {
         case IMMERSE_STATUS_HPEQ_ENABLED: return "IMMERSE_STATUS_HPEQ_ENABLED";
         case IMMERSE_STATUS_PROCESSING: return "IMMERSE_STATUS_PROCESSING";
         case IMMERSE_STATUS_NEW_HRTF: return "IMMERSE_STATUS_NEW_HRTF";
-        case IMMERSE_STATUS_DATA_STARTED: return "IMMERSE_STATUS_DATA_STARTED";
-        case IMMERSE_STATUS_DATA_ONBOARDING: return "IMMERSE_STATUS_DATA_ONBOARDING";
-        case IMMERSE_STATUS_DATA_AUTHORIZING: return "IMMERSE_STATUS_DATA_AUTHORIZING";
-        case IMMERSE_STATUS_DATA_PREPARING_DOWNLOAD: return "IMMERSE_STATUS_DATA_PREPARING_DOWNLOAD";
-        case IMMERSE_STATUS_DATA_DOWNLOADING: return "IMMERSE_STATUS_DATA_DOWNLOADING";
-        case IMMERSE_STATUS_DATA_FINISHED: return "IMMERSE_STATUS_DATA_FINISHED";
-        case IMMERSE_STATUS_FAIL_NETWORK: return "IMMERSE_STATUS_FAIL_NETWORK";
-        case IMMERSE_STATUS_FAIL_DOWNLOAD: return "IMMERSE_STATUS_FAIL_DOWNLOAD";
-        case IMMERSE_STATUS_FAIL_SAVE: return "IMMERSE_STATUS_FAIL_SAVE";
         case IMMERSE_STATUS_FAIL_SETUSERID_IMMERSE_ENABLED: return "IMMERSE_STATUS_FAIL_SETUSERID_IMMERSE_ENABLED";
         case IMMERSE_STATUS_FAIL_SETUSERID_SAME_USER: return "IMMERSE_STATUS_FAIL_SETUSERID_SAME_USER";
         case IMMERSE_STATUS_FAIL_RESETUSER_IMMERSE_ENABLED: return "IMMERSE_STATUS_FAIL_RESETUSER_IMMERSE_ENABLED";
         case IMMERSE_STATUS_INVALID: return "IMMERSE_STATUS_INVALID";
-        default: return "<unknown>";
+        default: return "<unknown_in_IMMERSE_STATUS>";
     }
 }
 
@@ -92,7 +84,7 @@ const char* to_string(SPATIAL_AUDIO_MODE val) {
     switch(val) {
         case IMMERSE_STEREODOWNMIX: return "IMMERSE_STEREODOWNMIX";
         case IMMERSE_PERSONALIZED: return "IMMERSE_PERSONALIZED";
-        default: return "<unknown>";
+        default: return "<unknown_in_SPATIAL_AUDIO_MODE>";
     }
 }
 
@@ -104,7 +96,7 @@ const char* to_string(IMMERSE_COMMERCE_STORE val) {
         case IMMERSE_COMMERCE_STORE_BATTLENET: return "IMMERSE_COMMERCE_STORE_BATTLENET";
         case IMMERSE_COMMERCE_STORE_STEAM: return "IMMERSE_COMMERCE_STORE_STEAM";
         case IMMERSE_COMMERCE_STORE_UBISOFT: return "IMMERSE_COMMERCE_STORE_UBISOFT";
-        default: return "<unknown>";
+        default: return "<unknown_in_IMMERSE_COMMERCE_STORE>";
     }
 }
 
@@ -114,7 +106,7 @@ const char* to_string(IMMERSE_TUNING val) {
         case IMMERSE_TUNING_2: return "IMMERSE_TUNING_2";
         case IMMERSE_TUNING_3: return "IMMERSE_TUNING_3";
         case IMMERSE_TUNING_INVALID: return "IMMERSE_TUNING_INVALID";
-        default: return "<unknown>";
+        default: return "<unknown_in_IMMERSE_TUNING>";
     }
 }
 
@@ -129,7 +121,7 @@ const char* to_string(CHANNEL_CONFIG val) {
         case IMMERSE_AMBISONIC_3OA: return "IMMERSE_AMBISONIC_3OA";
         case IMMERSE_AMBISONIC_5OA: return "IMMERSE_AMBISONIC_5OA";
         case IMMERSE_AMBISONIC_INVALID: return "IMMERSE_AMBISONIC_INVALID";
-        default: return "<unknown>";
+        default: return "<unknown_in_CHANNEL_CONFIG>";
     }
 }
 
@@ -148,7 +140,8 @@ const wchar_t* to_wstring(IMMERSE_USER_STATE val) {
         case IMMERSE_PURCHASED_LICENSE_EXPIRED: return L"IMMERSE_PURCHASED_LICENSE_EXPIRED";
         case IMMERSE_USER_UNDERAGE: return L"IMMERSE_USER_UNDERAGE";
         case IMMERSE_ERROR: return L"IMMERSE_ERROR";
-        default: return L"<unknown>";
+        case IMMERSE_FREE_TRIAL_AVAILABLE: return L"IMMERSE_FREE_TRIAL_AVAILABLE";
+        default: return L"<unknown_in_IMMERSE_USER_STATE>";
     }
 }
 
@@ -156,7 +149,7 @@ const wchar_t* to_wstring(IMMERSE_RESULT val) {
     switch(val) {
         case IMMERSE_SUCCESS: return L"IMMERSE_SUCCESS";
         case IMMERSE_FAIL: return L"IMMERSE_FAIL";
-        default: return L"<unknown>";
+        default: return L"<unknown_in_IMMERSE_RESULT>";
     }
 }
 
@@ -172,7 +165,7 @@ const wchar_t* to_wstring(IMMERSE_API_CALL_TYPE val) {
         case IMMERSE_API_CALL_INITIALIZECOMMERCE: return L"IMMERSE_API_CALL_INITIALIZECOMMERCE";
         case IMMERSE_API_CALL_ENABLEHPEQ: return L"IMMERSE_API_CALL_ENABLEHPEQ";
         case IMMERSE_API_CALL_SETCOSMETICITEMSTATE: return L"IMMERSE_API_CALL_SETCOSMETICITEMSTATE";
-        default: return L"<unknown>";
+        default: return L"<unknown_in_IMMERSE_API_CALL_TYPE>";
     }
 }
 
@@ -195,20 +188,11 @@ const wchar_t* to_wstring(IMMERSE_STATUS val) {
         case IMMERSE_STATUS_HPEQ_ENABLED: return L"IMMERSE_STATUS_HPEQ_ENABLED";
         case IMMERSE_STATUS_PROCESSING: return L"IMMERSE_STATUS_PROCESSING";
         case IMMERSE_STATUS_NEW_HRTF: return L"IMMERSE_STATUS_NEW_HRTF";
-        case IMMERSE_STATUS_DATA_STARTED: return L"IMMERSE_STATUS_DATA_STARTED";
-        case IMMERSE_STATUS_DATA_ONBOARDING: return L"IMMERSE_STATUS_DATA_ONBOARDING";
-        case IMMERSE_STATUS_DATA_AUTHORIZING: return L"IMMERSE_STATUS_DATA_AUTHORIZING";
-        case IMMERSE_STATUS_DATA_PREPARING_DOWNLOAD: return L"IMMERSE_STATUS_DATA_PREPARING_DOWNLOAD";
-        case IMMERSE_STATUS_DATA_DOWNLOADING: return L"IMMERSE_STATUS_DATA_DOWNLOADING";
-        case IMMERSE_STATUS_DATA_FINISHED: return L"IMMERSE_STATUS_DATA_FINISHED";
-        case IMMERSE_STATUS_FAIL_NETWORK: return L"IMMERSE_STATUS_FAIL_NETWORK";
-        case IMMERSE_STATUS_FAIL_DOWNLOAD: return L"IMMERSE_STATUS_FAIL_DOWNLOAD";
-        case IMMERSE_STATUS_FAIL_SAVE: return L"IMMERSE_STATUS_FAIL_SAVE";
         case IMMERSE_STATUS_FAIL_SETUSERID_IMMERSE_ENABLED: return L"IMMERSE_STATUS_FAIL_SETUSERID_IMMERSE_ENABLED";
         case IMMERSE_STATUS_FAIL_SETUSERID_SAME_USER: return L"IMMERSE_STATUS_FAIL_SETUSERID_SAME_USER";
         case IMMERSE_STATUS_FAIL_RESETUSER_IMMERSE_ENABLED: return L"IMMERSE_STATUS_FAIL_RESETUSER_IMMERSE_ENABLED";
         case IMMERSE_STATUS_INVALID: return L"IMMERSE_STATUS_INVALID";
-        default: return L"<unknown>";
+        default: return L"<unknown_in_IMMERSE_STATUS>";
     }
 }
 
@@ -216,7 +200,7 @@ const wchar_t* to_wstring(SPATIAL_AUDIO_MODE val) {
     switch(val) {
         case IMMERSE_STEREODOWNMIX: return L"IMMERSE_STEREODOWNMIX";
         case IMMERSE_PERSONALIZED: return L"IMMERSE_PERSONALIZED";
-        default: return L"<unknown>";
+        default: return L"<unknown_in_SPATIAL_AUDIO_MODE>";
     }
 }
 
@@ -228,7 +212,7 @@ const wchar_t* to_wstring(IMMERSE_COMMERCE_STORE val) {
         case IMMERSE_COMMERCE_STORE_BATTLENET: return L"IMMERSE_COMMERCE_STORE_BATTLENET";
         case IMMERSE_COMMERCE_STORE_STEAM: return L"IMMERSE_COMMERCE_STORE_STEAM";
         case IMMERSE_COMMERCE_STORE_UBISOFT: return L"IMMERSE_COMMERCE_STORE_UBISOFT";
-        default: return L"<unknown>";
+        default: return L"<unknown_in_IMMERSE_COMMERCE_STORE>";
     }
 }
 
@@ -238,7 +222,7 @@ const wchar_t* to_wstring(IMMERSE_TUNING val) {
         case IMMERSE_TUNING_2: return L"IMMERSE_TUNING_2";
         case IMMERSE_TUNING_3: return L"IMMERSE_TUNING_3";
         case IMMERSE_TUNING_INVALID: return L"IMMERSE_TUNING_INVALID";
-        default: return L"<unknown>";
+        default: return L"<unknown_in_IMMERSE_TUNING>";
     }
 }
 
@@ -253,7 +237,7 @@ const wchar_t* to_wstring(CHANNEL_CONFIG val) {
         case IMMERSE_AMBISONIC_3OA: return L"IMMERSE_AMBISONIC_3OA";
         case IMMERSE_AMBISONIC_5OA: return L"IMMERSE_AMBISONIC_5OA";
         case IMMERSE_AMBISONIC_INVALID: return L"IMMERSE_AMBISONIC_INVALID";
-        default: return L"<unknown>";
+        default: return L"<unknown_in_CHANNEL_CONFIG>";
     }
 }
 
@@ -272,6 +256,7 @@ const ELogVerbosity::Type to_verbosity (const IMMERSE_USER_STATE val) {
         case IMMERSE_PURCHASED_LICENSE_EXPIRED: return ELogVerbosity::Type::Log;
         case IMMERSE_USER_UNDERAGE: return ELogVerbosity::Type::Log;
         case IMMERSE_ERROR: return ELogVerbosity::Type::Error;
+        case IMMERSE_FREE_TRIAL_AVAILABLE: return ELogVerbosity::Type::Log;
         default: return ELogVerbosity::Type::Warning;
     }
 }
@@ -319,15 +304,6 @@ const ELogVerbosity::Type to_verbosity (const IMMERSE_STATUS val) {
         case IMMERSE_STATUS_HPEQ_ENABLED: return ELogVerbosity::Type::Log;
         case IMMERSE_STATUS_PROCESSING: return ELogVerbosity::Type::Log;
         case IMMERSE_STATUS_NEW_HRTF: return ELogVerbosity::Type::Log;
-        case IMMERSE_STATUS_DATA_STARTED: return ELogVerbosity::Type::Log;
-        case IMMERSE_STATUS_DATA_ONBOARDING: return ELogVerbosity::Type::Log;
-        case IMMERSE_STATUS_DATA_AUTHORIZING: return ELogVerbosity::Type::Log;
-        case IMMERSE_STATUS_DATA_PREPARING_DOWNLOAD: return ELogVerbosity::Type::Log;
-        case IMMERSE_STATUS_DATA_DOWNLOADING: return ELogVerbosity::Type::Log;
-        case IMMERSE_STATUS_DATA_FINISHED: return ELogVerbosity::Type::Log;
-        case IMMERSE_STATUS_FAIL_NETWORK: return ELogVerbosity::Type::Log;
-        case IMMERSE_STATUS_FAIL_DOWNLOAD: return ELogVerbosity::Type::Log;
-        case IMMERSE_STATUS_FAIL_SAVE: return ELogVerbosity::Type::Log;
         case IMMERSE_STATUS_FAIL_SETUSERID_IMMERSE_ENABLED: return ELogVerbosity::Type::Log;
         case IMMERSE_STATUS_FAIL_SETUSERID_SAME_USER: return ELogVerbosity::Type::Log;
         case IMMERSE_STATUS_FAIL_RESETUSER_IMMERSE_ENABLED: return ELogVerbosity::Type::Log;
@@ -395,6 +371,7 @@ bool to_IMMERSE_USER_STATE(const char* strval, IMMERSE_USER_STATE& outval) {
     if (strcmp(strval, "IMMERSE_PURCHASED_LICENSE_EXPIRED") == 0) { outval = IMMERSE_PURCHASED_LICENSE_EXPIRED; return true; }
     if (strcmp(strval, "IMMERSE_USER_UNDERAGE") == 0) { outval = IMMERSE_USER_UNDERAGE; return true; }
     if (strcmp(strval, "IMMERSE_ERROR") == 0) { outval = IMMERSE_ERROR; return true; }
+    if (strcmp(strval, "IMMERSE_FREE_TRIAL_AVAILABLE") == 0) { outval = IMMERSE_FREE_TRIAL_AVAILABLE; return true; }
     return false;
 }
 
@@ -436,15 +413,6 @@ bool to_IMMERSE_STATUS(const char* strval, IMMERSE_STATUS& outval) {
     if (strcmp(strval, "IMMERSE_STATUS_HPEQ_ENABLED") == 0) { outval = IMMERSE_STATUS_HPEQ_ENABLED; return true; }
     if (strcmp(strval, "IMMERSE_STATUS_PROCESSING") == 0) { outval = IMMERSE_STATUS_PROCESSING; return true; }
     if (strcmp(strval, "IMMERSE_STATUS_NEW_HRTF") == 0) { outval = IMMERSE_STATUS_NEW_HRTF; return true; }
-    if (strcmp(strval, "IMMERSE_STATUS_DATA_STARTED") == 0) { outval = IMMERSE_STATUS_DATA_STARTED; return true; }
-    if (strcmp(strval, "IMMERSE_STATUS_DATA_ONBOARDING") == 0) { outval = IMMERSE_STATUS_DATA_ONBOARDING; return true; }
-    if (strcmp(strval, "IMMERSE_STATUS_DATA_AUTHORIZING") == 0) { outval = IMMERSE_STATUS_DATA_AUTHORIZING; return true; }
-    if (strcmp(strval, "IMMERSE_STATUS_DATA_PREPARING_DOWNLOAD") == 0) { outval = IMMERSE_STATUS_DATA_PREPARING_DOWNLOAD; return true; }
-    if (strcmp(strval, "IMMERSE_STATUS_DATA_DOWNLOADING") == 0) { outval = IMMERSE_STATUS_DATA_DOWNLOADING; return true; }
-    if (strcmp(strval, "IMMERSE_STATUS_DATA_FINISHED") == 0) { outval = IMMERSE_STATUS_DATA_FINISHED; return true; }
-    if (strcmp(strval, "IMMERSE_STATUS_FAIL_NETWORK") == 0) { outval = IMMERSE_STATUS_FAIL_NETWORK; return true; }
-    if (strcmp(strval, "IMMERSE_STATUS_FAIL_DOWNLOAD") == 0) { outval = IMMERSE_STATUS_FAIL_DOWNLOAD; return true; }
-    if (strcmp(strval, "IMMERSE_STATUS_FAIL_SAVE") == 0) { outval = IMMERSE_STATUS_FAIL_SAVE; return true; }
     if (strcmp(strval, "IMMERSE_STATUS_FAIL_SETUSERID_IMMERSE_ENABLED") == 0) { outval = IMMERSE_STATUS_FAIL_SETUSERID_IMMERSE_ENABLED; return true; }
     if (strcmp(strval, "IMMERSE_STATUS_FAIL_SETUSERID_SAME_USER") == 0) { outval = IMMERSE_STATUS_FAIL_SETUSERID_SAME_USER; return true; }
     if (strcmp(strval, "IMMERSE_STATUS_FAIL_RESETUSER_IMMERSE_ENABLED") == 0) { outval = IMMERSE_STATUS_FAIL_RESETUSER_IMMERSE_ENABLED; return true; }
