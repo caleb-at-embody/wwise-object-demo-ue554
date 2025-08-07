@@ -81,6 +81,7 @@ public:
         ReflectionDisplayEnabled = !ReflectionDisplayEnabled;
     }
 
+    /*
     void DrawField(
         FVector2D& position, 
         const SINGLE_FIELD& field, 
@@ -94,6 +95,7 @@ public:
         const FWidgetStyle& InWidgetStyle,
         bool bParentEnabled
     ) const;
+    */
 
     virtual int32 NativePaint(
         const FPaintArgs& Args, 

@@ -14,6 +14,7 @@
 
 #include "ImmerseUITypes.h"
 #include "ImmerseAsyncTypes.h"
+#include <stdbool.h>
 
 #ifdef __cplusplus
 extern "C" {
@@ -26,12 +27,16 @@ extern "C" {
 #endif
 
 EMBODY_EXPORT IMMERSE_RESULT Immerse_SetUICallback(UICallback inUiCallback);
-EMBODY_EXPORT IMMERSE_RESULT Immerse_OnEhmPortalRequested(const SUserId* inUserId,
-                                    SPATIAL_AUDIO_MODE inSpatialAudioMode,
-                                    headsetId inImmerseHeadsetId);
 EMBODY_EXPORT IMMERSE_RESULT Immerse_OnPurchaseRequested();
 EMBODY_EXPORT IMMERSE_RESULT Immerse_OnHeadsetIdRequested(headsetId inImmerseHeadsetId);
 EMBODY_EXPORT IMMERSE_RESULT Immerse_OnEhmToggleRequested(SPATIAL_AUDIO_MODE inSpatialAudioMode);
+EMBODY_EXPORT IMMERSE_RESULT Immerse_SetLocalizationDataSource(const ImmersePath *inFilePath);
+EMBODY_EXPORT IMMERSE_RESULT Immerse_ToggleUserImagePolling(bool inEnable);
+
+// Deprecated (kept for backward compatibility)
+EMBODY_EXPORT IMMERSE_RESULT Immerse_OnEhmPortalRequested(const SUserId* inUserId,
+                                    SPATIAL_AUDIO_MODE inSpatialAudioMode,
+                                    headsetId inImmerseHeadsetId);
 EMBODY_EXPORT IMMERSE_RESULT Immerse_OnSwitchToUniversalRequested();
 
 #ifdef __cplusplus

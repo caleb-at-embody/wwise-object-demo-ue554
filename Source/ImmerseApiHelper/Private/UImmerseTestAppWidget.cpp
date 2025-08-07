@@ -233,6 +233,7 @@ void UImmerseTestAppWidget::NativeTick(const FGeometry& MyGeometry, float InDelt
 }
 
 ////////////////////////////////////////////////////////////////
+/*
 void UImmerseTestAppWidget::DrawField
 (
     FVector2D& position,
@@ -296,6 +297,7 @@ const
         );
     }
 }
+*/
 
 ////////////////////////////////////////////////////////////////
 int32 UImmerseTestAppWidget::NativePaint(
@@ -312,6 +314,8 @@ const
     {
         return LayerId;
     }
+
+    /*
 
     FSlateFontInfo FontInfo = FCoreStyle::Get().GetFontStyle("NormalFont");
     FontInfo.Size = 10;
@@ -361,6 +365,9 @@ const
     );
 
     return l + 2;
+    */
+
+    return LayerId;
 }
 
 #pragma warning(pop)

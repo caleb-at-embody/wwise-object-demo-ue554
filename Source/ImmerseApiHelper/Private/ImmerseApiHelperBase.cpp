@@ -64,8 +64,9 @@ void UImmerseApiHelperBase::Initialize() {
     if (Manager) {
       FStatusMessageContents reported_callback_message;
       reported_callback_message.LastCallType = to_string(IMMERSE_API_CALL_INITIALIZE);
-      reported_callback_message.MessageHeadline = "Initialization Failed";
-      reported_callback_message.MessageBody = "Ensure ImmerseEngine library is correctly installed";
+      // reported_callback_message.MessageHeadline = "Initialization Failed";
+      // reported_callback_message.MessageBody = "Ensure ImmerseEngine library is correctly installed";
+      reported_callback_message.StatusCode = "NA101";
       Manager->SetStatusMessage(reported_callback_message);
     }
   }

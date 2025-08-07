@@ -8,8 +8,7 @@
 #include <stdint.h>
 #include "Logging/LogVerbosity.h"
 
-#include "c:\repos\wwise-object-demo-ue554\Plugins\Wwise\ThirdParty\include\AK\Plugin\ImmerseAsyncTypes.h"
-
+#include "AK/Plugin/ImmerseAsyncTypes.h"
 #ifndef ImmerseChar
 typedef char ImmerseChar;
 #endif
@@ -17,15 +16,6 @@ typedef char ImmerseChar;
 #ifndef ImmerseWideChar
 typedef wchar_t ImmerseWideChar;
 #endif
-
-struct SINGLE_FIELD
-{
-  int id;             // Unique identifier of instances
-  std::wstring type;   // Name of the type as string
-  std::wstring name;   // Name of the field as string
-  std::wstring value;  // Value as string
-  std::vector<SINGLE_FIELD> nested_values;
-};
 
 const char* to_string(IMMERSE_USER_STATE val);
 const char* to_string(IMMERSE_RESULT val);

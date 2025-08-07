@@ -46,11 +46,16 @@ struct FStatusMessageContents
     UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "FStatusMessageContents")
     FString LastCallType;
 
+    /*
     UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "FStatusMessageContents")
     FString MessageHeadline;
 
     UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "FStatusMessageContents")
     FString MessageBody;
+    */
+
+    UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "FStatusMessageContents")
+    FString StatusCode;
 
     UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "FStatusMessageContents")
     FString MessageLicenseType;
@@ -153,6 +158,7 @@ public:
     ////////////////////////////////
     // UI Portal Interface
 
+    /*
     void ReflectPortalData(const SEhmUiParameters *InDataRaw);
 
     FCriticalSection* GetCriticalSection();
@@ -164,6 +170,7 @@ public:
 
     SINGLE_FIELD ReflectedPortalData;
     mutable FCriticalSection Mutex;
+    */
 };
 
 ////////////////////////////////////////////////////////////////
