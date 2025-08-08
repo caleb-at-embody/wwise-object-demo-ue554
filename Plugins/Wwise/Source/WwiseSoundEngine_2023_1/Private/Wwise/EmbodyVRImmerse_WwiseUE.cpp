@@ -118,6 +118,7 @@ bool EmbodyVRImmerse_WwiseUE::InitializeImmerse(const FString& immerseApiLibrary
 	// Initialization
 
 	SImmerseInit sImmerseInit;
+	memset(&sImmerseInit, 0, sizeof(sImmerseInit));
 #ifdef _WIN32
 	sImmerseInit.mImmerseDllPath = *immerseApiLibraryPath;
 	sImmerseInit.mDataStoragePath = *dataStoragePath;

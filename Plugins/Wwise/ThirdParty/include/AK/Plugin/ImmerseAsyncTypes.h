@@ -29,6 +29,17 @@ typedef char ImmersePath;
 typedef uint64_t audioProcessor;
 typedef uint64_t headsetId;
 
+typedef enum {
+  IMMERSE_EVENT_INIT_START = 0,
+  IMMERSE_EVENT_INIT_END = 1,
+  IMMERSE_EVENT_TERM_START = 2,
+  IMMERSE_EVENT_TERM_END = 3,
+  IMMERSE_EVENT_PROC_START = 4,
+  IMMERSE_EVENT_PROC_END = 5
+} IMMERSE_EVENT_MARKER;
+
+typedef void (*ImmerseEventMarkerCallback)(IMMERSE_EVENT_MARKER);
+
 // Synchronous result types.
 typedef enum {
   IMMERSE_SUCCESS = 0,
@@ -175,6 +186,7 @@ typedef struct {
   const ImmersePath *mDataStoragePath;
   int mNumSupportedChannelConfigs;
   CHANNEL_CONFIG mSupportedChannelConfigs[IMMERSE_AMBISONIC_INVALID];
+  ImmerseEventMarkerCallback mImmerseEventMarkerCallback;
 } SImmerseInit;
 
 typedef struct {
