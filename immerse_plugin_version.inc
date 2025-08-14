@@ -1,5 +1,5 @@
 // Modify this file to reflect the currently included version of the plugin
-#define IMMERSE_PLUGIN_VERSION "2023.1.13.1018"
+#define IMMERSE_PLUGIN_VERSION "2023.1.13.1019"
 #define IMMERSE_PLUGIN_GT_ENABLED "N/A"
 #define IMMERSE_PLUGIN_CLIENT "TECHLAND"
 
